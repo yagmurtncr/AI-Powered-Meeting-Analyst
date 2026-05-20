@@ -1,0 +1,1137 @@
+{
+  "audio_path": "dataset\\local_external\\youtube\\z0vnPbSTdE_10m13m.wav",
+  "keywords": [
+    "hocam",
+    "böyle",
+    "benim",
+    "sizin",
+    "tane",
+    "falan",
+    "şaşan",
+    "adam",
+    "gittim",
+    "lakos",
+    "vardı",
+    "zaten"
+  ],
+  "executive_summary": [
+    {
+      "time": "00:38",
+      "speaker": "SPEAKER_01",
+      "text": "Bayağı böyle bir tane lakos montum vardı."
+    },
+    {
+      "time": "00:40",
+      "speaker": "SPEAKER_01",
+      "text": "Böyle lakosun çakma mont mu diye böyle bir insanlar için furi olduğu bir dönem var diye."
+    },
+    {
+      "time": "01:09",
+      "speaker": "SPEAKER_01",
+      "text": "Hocam ben sizin bu teşgalenizin arkasında ben çay içen bir adam oldum."
+    },
+    {
+      "time": "01:42",
+      "speaker": "SPEAKER_01",
+      "text": "Benim babam o adamın elli tane kasetini aldı millete dağıttı yani."
+    },
+    {
+      "time": "02:50",
+      "speaker": "SPEAKER_01",
+      "text": "Ben de şey yani götüm kalktığınızın sırada böyle önemli bir sahnede oynayacağız falan derken arkada çay içen adam olduk neyse."
+    }
+  ],
+  "model_summary": null,
+  "model_summary_status": "not_generated",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "SPEAKER_00": "🔴 Negatif (1.00)",
+    "SPEAKER_01": "🔴 Negatif (0.99)",
+    "SPEAKER_02": "🔴 Negatif (0.77)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "00:28",
+      "end": "00:34",
+      "title": "Yorumlarda / Buluşalım",
+      "keywords": [
+        "yorumlarda",
+        "buluşalım",
+        "tavrına",
+        "veriyorum",
+        "adam"
+      ],
+      "speakers": [
+        "SPEAKER_00"
+      ]
+    },
+    {
+      "start": "00:34",
+      "end": "00:40",
+      "title": "Gittim / Sevgili",
+      "keywords": [
+        "gittim",
+        "sevgili",
+        "hocam",
+        "hani",
+        "sizin"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:40",
+      "end": "00:48",
+      "title": "Böyle / Lakos",
+      "keywords": [
+        "böyle",
+        "lakos",
+        "lakosun",
+        "çakma",
+        "mont"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:48",
+      "end": "00:55",
+      "title": "Allah / Ömrüm",
+      "keywords": [
+        "allah",
+        "ömrüm",
+        "öyle",
+        "geçti",
+        "zaten"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:55",
+      "end": "01:05",
+      "title": "Böyle / Yanımda",
+      "keywords": [
+        "böyle",
+        "yanımda",
+        "örgü",
+        "öğren",
+        "teyzeler"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:05",
+      "end": "01:19",
+      "title": "Hani / Söylettirecekler",
+      "keywords": [
+        "hani",
+        "söylettirecekler",
+        "ezberlettirecekler",
+        "oynattıracaklarını",
+        "bilmiyorum"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:19",
+      "end": "01:27",
+      "title": "Harıl / Soğuktan",
+      "keywords": [
+        "harıl",
+        "soğuktan",
+        "akıyor",
+        "ablayı",
+        "dinliyorum"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:28",
+      "end": "01:37",
+      "title": "Sadece / Sahne",
+      "keywords": [
+        "sadece",
+        "sahne",
+        "bitsin",
+        "bizde",
+        "ilhan"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:37",
+      "end": "01:42",
+      "title": "Sizde / Yanıyoruz",
+      "keywords": [
+        "sizde",
+        "yanıyoruz",
+        "karavanda",
+        "bizde",
+        "burada"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:42",
+      "end": "01:49",
+      "title": "Tane / Şaşan",
+      "keywords": [
+        "tane",
+        "şaşan",
+        "kaseti",
+        "benim",
+        "babam"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:49",
+      "end": "01:56",
+      "title": "Yönetmen / Hocam",
+      "keywords": [
+        "yönetmen",
+        "hocam",
+        "şimdi",
+        "olaya",
+        "gelin"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:56",
+      "end": "02:00",
+      "title": "Bağırdı / Sessiz",
+      "keywords": [
+        "bağırdı",
+        "sessiz",
+        "olun",
+        "hiçbir",
+        "konuşmuyordum"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "02:00",
+      "end": "02:07",
+      "title": "Durdu / Dedim",
+      "keywords": [
+        "durdu",
+        "dedim",
+        "buna",
+        "gelemeyeceğim",
+        "bana"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "02:07",
+      "end": "02:12",
+      "title": "Dolmuş / Böyle",
+      "keywords": [
+        "dolmuş",
+        "böyle",
+        "şeyim",
+        "hocam",
+        "sahne"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "02:12",
+      "end": "02:18",
+      "title": "Inceden / Uzayım",
+      "keywords": [
+        "inceden",
+        "uzayım",
+        "beykozlar",
+        "benim",
+        "sahne"
+      ],
+      "speakers": [
+        "SPEAKER_01",
+        "SPEAKER_02"
+      ]
+    },
+    {
+      "start": "02:18",
+      "end": "02:22",
+      "title": "Oyuncu / Kayboldu",
+      "keywords": [
+        "oyuncu",
+        "kayboldu",
+        "verdiler",
+        "geldik",
+        "karavanlar"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_02"
+      ]
+    },
+    {
+      "start": "02:23",
+      "end": "02:26",
+      "title": "Ertuğrul / Buluşmak",
+      "keywords": [
+        "ertuğrul",
+        "buluşmak",
+        "zorunda",
+        "kalmıştı",
+        "arkadaşlar"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01",
+        "SPEAKER_02"
+      ]
+    },
+    {
+      "start": "02:26",
+      "end": "02:31",
+      "title": "Beni / Esir",
+      "keywords": [
+        "beni",
+        "esir",
+        "hocam",
+        "diyorum",
+        "zaten"
+      ],
+      "speakers": [
+        "SPEAKER_01",
+        "SPEAKER_02"
+      ]
+    },
+    {
+      "start": "02:31",
+      "end": "02:35",
+      "title": "Yoktun / Hocam",
+      "keywords": [
+        "yoktun",
+        "hocam",
+        "benim",
+        "isim",
+        "yerde"
+      ],
+      "speakers": [
+        "SPEAKER_01",
+        "SPEAKER_02"
+      ]
+    },
+    {
+      "start": "02:35",
+      "end": "02:43",
+      "title": "Hocam / Aliye",
+      "keywords": [
+        "hocam",
+        "aliye",
+        "disi",
+        "baya",
+        "süksesiz"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "02:43",
+      "end": "02:46",
+      "title": "Şehir / Rating",
+      "keywords": [
+        "şehir",
+        "rating",
+        "anasını",
+        "alıyor"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "02:46",
+      "end": "02:58",
+      "title": "Böyle / Düşünün",
+      "keywords": [
+        "böyle",
+        "düşünün",
+        "çocuğun",
+        "kaçırılma",
+        "sahnesi"
+      ],
+      "speakers": [
+        "SPEAKER_01",
+        "SPEAKER_02"
+      ]
+    },
+    {
+      "start": "02:58",
+      "end": "02:59",
+      "title": "Hayır / Görüyor",
+      "keywords": [
+        "hayır",
+        "görüyor"
+      ],
+      "speakers": [
+        "SPEAKER_02"
+      ]
+    }
+  ],
+  "action_items": [],
+  "todo_list": [],
+  "interaction_network": {
+    "nodes": {
+      "SPEAKER_00": {
+        "talk_time_seconds": 19.04,
+        "turn_count": 14,
+        "positive": 0,
+        "negative": 14
+      },
+      "SPEAKER_01": {
+        "talk_time_seconds": 116.88,
+        "turn_count": 65,
+        "positive": 0,
+        "negative": 65
+      },
+      "SPEAKER_02": {
+        "talk_time_seconds": 13.52,
+        "turn_count": 11,
+        "positive": 0,
+        "negative": 11
+      }
+    },
+    "edges": [
+      {
+        "source": "SPEAKER_00",
+        "target": "SPEAKER_01",
+        "turn_transitions": 3,
+        "fast_transitions": 3
+      },
+      {
+        "source": "SPEAKER_00",
+        "target": "SPEAKER_02",
+        "turn_transitions": 1,
+        "fast_transitions": 1
+      },
+      {
+        "source": "SPEAKER_01",
+        "target": "SPEAKER_00",
+        "turn_transitions": 2,
+        "fast_transitions": 2
+      },
+      {
+        "source": "SPEAKER_01",
+        "target": "SPEAKER_02",
+        "turn_transitions": 4,
+        "fast_transitions": 4
+      },
+      {
+        "source": "SPEAKER_02",
+        "target": "SPEAKER_00",
+        "turn_transitions": 1,
+        "fast_transitions": 1
+      },
+      {
+        "source": "SPEAKER_02",
+        "target": "SPEAKER_01",
+        "turn_transitions": 3,
+        "fast_transitions": 3
+      }
+    ],
+    "speaker_count": 3,
+    "dominant_speaker": "SPEAKER_01",
+    "mermaid": "graph LR\n    SPEAKER_00 -->|3 geçiş / 3 hızlı| SPEAKER_01\n    SPEAKER_01 -->|2 geçiş / 2 hızlı| SPEAKER_00\n    SPEAKER_01 -->|4 geçiş / 4 hızlı| SPEAKER_02\n    SPEAKER_02 -->|1 geçiş / 1 hızlı| SPEAKER_00\n    SPEAKER_00 -->|1 geçiş / 1 hızlı| SPEAKER_02\n    SPEAKER_02 -->|3 geçiş / 3 hızlı| SPEAKER_01"
+  },
+  "meeting_health": {
+    "duration_seconds": 149.44,
+    "speaker_count": 3,
+    "speaker_share_percent": {
+      "SPEAKER_00": 12.7,
+      "SPEAKER_01": 78.2,
+      "SPEAKER_02": 9.0
+    },
+    "sentiment_counts": {
+      "negative": 3
+    },
+    "fast_turn_changes": 14,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 14
+  },
+  "transcript": [
+    {
+      "start": 28.32,
+      "end": 29.28,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Yorumlarda buluşalım."
+    },
+    {
+      "start": 29.28,
+      "end": 31.84,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Ben bu tavrına GH veriyorum."
+    },
+    {
+      "start": 31.84,
+      "end": 33.36,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Bu adam anan ne dedi?"
+    },
+    {
+      "start": 33.36,
+      "end": 34.16,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Oldu pardon."
+    },
+    {
+      "start": 34.16,
+      "end": 35.92,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Sevgili hocam ben gittim Ali'ye."
+    },
+    {
+      "start": 35.92,
+      "end": 38.16,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hani o sizin paraya para demediniz dönemde."
+    },
+    {
+      "start": 38.16,
+      "end": 38.72,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben gittim."
+    },
+    {
+      "start": 38.72,
+      "end": 40.48,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bayağı böyle bir tane lakos montum vardı."
+    },
+    {
+      "start": 40.48,
+      "end": 44.64,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Böyle lakosun çakma mont mu diye böyle bir insanlar için furi olduğu bir dönem var diye."
+    },
+    {
+      "start": 44.64,
+      "end": 46.08,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Demir logoya dönmüş bir lakos."
+    },
+    {
+      "start": 46.08,
+      "end": 46.8,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Millete şey diyorum."
+    },
+    {
+      "start": 46.8,
+      "end": 48.8,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Orjinal lakos kastıyor görmüyor musun?"
+    },
+    {
+      "start": 48.8,
+      "end": 50.16,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ömrüm öyle geçti zaten."
+    },
+    {
+      "start": 50.16,
+      "end": 51.84,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bir de gittim Beykoz'a çay başısına."
+    },
+    {
+      "start": 51.84,
+      "end": 53.68,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hocam dur Allah dur dur Allah dur."
+    },
+    {
+      "start": 53.68,
+      "end": 55.76,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Dersektan şöyle bir muhabbete şahit olmuştum."
+    },
+    {
+      "start": 55.76,
+      "end": 57.84,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yanımda örgü öğren teyzeler vardı."
+    },
+    {
+      "start": 57.84,
+      "end": 61.44,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "İşte benim oğlan Kurtlar Vadisi'ne gitti falan muhabbetleri duyuyorum."
+    },
+    {
+      "start": 61.44,
+      "end": 63.36,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "İşte böyle Maya Drone Casting Ajanse iseri."
+    },
+    {
+      "start": 63.36,
+      "end": 65.28,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben o sırada böyle burada ne yapacağım?"
+    },
+    {
+      "start": 65.28,
+      "end": 69.44,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hani bir şey söylettirecekler mi ezberlettirecekler mi oynattıracaklarını bilmiyorum."
+    },
+    {
+      "start": 69.44,
+      "end": 74.4,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hocam ben sizin bu teşgalenizin arkasında ben çay içen bir adam oldum."
+    },
+    {
+      "start": 74.4,
+      "end": 77.84,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Beykoz'da o zamanlar öyle bir soğuktu ki size yemin ediyorum."
+    },
+    {
+      "start": 77.84,
+      "end": 79.68,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Burnumdaki sümü durduramıyorum."
+    },
+    {
+      "start": 79.68,
+      "end": 81.36,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Soğuktan harıl harıl akıyor."
+    },
+    {
+      "start": 81.36,
+      "end": 83.92,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ablayı dinliyorum, burnumu sülüyorum vesaire falan filan."
+    },
+    {
+      "start": 83.92,
+      "end": 86.56,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Cebimde de iki tane ilhan şaşan kaseti var."
+    },
+    {
+      "start": 86.56,
+      "end": 87.68,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Neler oluyor biz albümü?"
+    },
+    {
+      "start": 88.64,
+      "end": 91.36,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ve ben sadece o sahne bitsin diye."
+    },
+    {
+      "start": 91.36,
+      "end": 93.76,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Bizde ilhan şaşan ne karavandayız değil mi Sıcak?"
+    },
+    {
+      "start": 93.76,
+      "end": 95.44,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Hocam onu da şimdi ayran mı yapacağız?"
+    },
+    {
+      "start": 95.44,
+      "end": 97.28,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Bu da Cebimde çelimeler böyle bekliyor."
+    },
+    {
+      "start": 97.28,
+      "end": 98.64,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Sizde yanıyoruz karavanda."
+    },
+    {
+      "start": 98.64,
+      "end": 99.92,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Bizde burada yakılar var."
+    },
+    {
+      "start": 99.92,
+      "end": 101.76,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ama derde baksana hocam ya."
+    },
+    {
+      "start": 101.76,
+      "end": 102.8,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "İki kasetle gelmişim."
+    },
+    {
+      "start": 102.8,
+      "end": 105.84,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Benim babam o adamın elli tane kasetini aldı millete dağıttı yani."
+    },
+    {
+      "start": 105.84,
+      "end": 107.04,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "İlan şaşan kaseti binler."
+    },
+    {
+      "start": 107.04,
+      "end": 108.88,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Torbidodu otuz tane ilhan şaşan kaseti vardı."
+    },
+    {
+      "start": 108.88,
+      "end": 109.92,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "O karavanda senin de hakkın var."
+    },
+    {
+      "start": 109.92,
+      "end": 111.44,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hocam şimdi olaya gelin."
+    },
+    {
+      "start": 111.44,
+      "end": 112.0,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Babamla."
+    },
+    {
+      "start": 112.0,
+      "end": 114.88,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "O sizin yönetmen ya da işte yönetmen yardımı siz dediniz."
+    },
+    {
+      "start": 114.88,
+      "end": 116.24,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Arkadaş bir bağırdı."
+    },
+    {
+      "start": 116.32,
+      "end": 117.28,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bir bağırdı."
+    },
+    {
+      "start": 117.28,
+      "end": 118.4,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Sessiz olun diye."
+    },
+    {
+      "start": 118.4,
+      "end": 119.36,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben hiçbir şey konuşmuyordum."
+    },
+    {
+      "start": 119.36,
+      "end": 120.8,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Benim burnumdaki sümük durdu."
+    },
+    {
+      "start": 120.8,
+      "end": 122.8,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Durdu ve dedim ki ben buna gelemeyeceğim."
+    },
+    {
+      "start": 122.8,
+      "end": 123.84,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bana niye bağırıyorlar ya?"
+    },
+    {
+      "start": 123.84,
+      "end": 125.76,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben zaten gelmiş 5 konuş para almıyorum yani."
+    },
+    {
+      "start": 125.76,
+      "end": 127.04,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Aliye de figür hanım yani."
+    },
+    {
+      "start": 127.04,
+      "end": 128.0,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Niye böyle bir şeyim ki?"
+    },
+    {
+      "start": 128.0,
+      "end": 129.6,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hocam sahne arası geldi."
+    },
+    {
+      "start": 129.6,
+      "end": 130.96,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Devamlık mevamlık hak getire."
+    },
+    {
+      "start": 130.96,
+      "end": 132.72,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Baktım dolmuş saatlerine dolmuş var."
+    },
+    {
+      "start": 132.72,
+      "end": 133.76,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben inceden bir uzayım."
+    },
+    {
+      "start": 133.76,
+      "end": 135.6,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Beykozlar benim sahne mane hikaye."
+    },
+    {
+      "start": 135.6,
+      "end": 137.44,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "O gün büyük kriz çıkmıştı Aliye setinde."
+    },
+    {
+      "start": 137.44,
+      "end": 138.48,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Haberlerde görmüştüm."
+    },
+    {
+      "start": 138.48,
+      "end": 140.24,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Bir oyuncu kayboldu diye ara verdiler."
+    },
+    {
+      "start": 140.24,
+      "end": 141.12,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Bir şey de geldik."
+    },
+    {
+      "start": 141.12,
+      "end": 142.08,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Karavanlar çekildi."
+    },
+    {
+      "start": 142.08,
+      "end": 142.96,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Biz elere dağıldık."
+    },
+    {
+      "start": 143.04,
+      "end": 144.4,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "Ertuğrul bir daha buluşmak zorunda kalmıştı."
+    },
+    {
+      "start": 144.4,
+      "end": 145.28,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Arkadaşlar Ali yok."
+    },
+    {
+      "start": 145.28,
+      "end": 146.0,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ali yok."
+    },
+    {
+      "start": 146.0,
+      "end": 146.56,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hayır."
+    },
+    {
+      "start": 146.56,
+      "end": 148.88,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Esir hocam ben de diyorum ki zaten benlik bir şey yok."
+    },
+    {
+      "start": 148.88,
+      "end": 149.76,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Beni salın yani."
+    },
+    {
+      "start": 149.76,
+      "end": 150.88,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben orada mıydı?"
+    },
+    {
+      "start": 150.88,
+      "end": 151.68,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Uzaktan beni gördüm."
+    },
+    {
+      "start": 151.68,
+      "end": 152.4,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Sen yoktun hocam."
+    },
+    {
+      "start": 152.4,
+      "end": 154.08,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Benim isim bir yerde griisini falan yiyordu."
+    },
+    {
+      "start": 154.08,
+      "end": 154.64,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Giri."
+    },
+    {
+      "start": 154.64,
+      "end": 155.28,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Fihri."
+    },
+    {
+      "start": 155.28,
+      "end": 157.28,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ama şey yani hocam bir de Aliye disi."
+    },
+    {
+      "start": 157.28,
+      "end": 159.68,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Baya süksesiz bir dizi yani anasını ağlatıyor ortada."
+    },
+    {
+      "start": 159.68,
+      "end": 161.12,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "65 şehir alıyordu hocam."
+    },
+    {
+      "start": 161.84,
+      "end": 163.36,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hocam sizin bölümde."
+    },
+    {
+      "start": 163.36,
+      "end": 164.24,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "65 şehir."
+    },
+    {
+      "start": 164.24,
+      "end": 165.36,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "33 rating."
+    },
+    {
+      "start": 165.36,
+      "end": 166.08,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Anasını alıyor."
+    },
+    {
+      "start": 166.08,
+      "end": 166.72,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bir şey o."
+    },
+    {
+      "start": 166.72,
+      "end": 167.28,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Düşünün ya."
+    },
+    {
+      "start": 167.28,
+      "end": 170.24,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "O çocuğun kaçırılma sahnesi bütün Türkiye'de olay olmuştu."
+    },
+    {
+      "start": 170.24,
+      "end": 175.28,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ben de şey yani götüm kalktığınızın sırada böyle önemli bir sahnede oynayacağız falan derken arkada çay içen adam olduk neyse."
+    },
+    {
+      "start": 175.28,
+      "end": 178.08,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Abi setler böyle ama ben pekara çıkalımdan dayak yiyordum mesela."
+    },
+    {
+      "start": 178.08,
+      "end": 178.88,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Hayır ama bak."
+    },
+    {
+      "start": 178.88,
+      "end": 179.6,
+      "speaker": "SPEAKER_02",
+      "sentiment": "🔴 Negatif (0.77)",
+      "text": "Görüyor da abi."
+    }
+  ],
+  "preprocessing": {
+    "original_path": "dataset\\local_external\\youtube\\z0vnPbSTdE_10m13m.wav",
+    "normalized_path": "preprocessed_audio\\z0vnPbSTdE_10m13m_normalized.wav",
+    "analysis_path": "preprocessed_audio\\z0vnPbSTdE_10m13m_analysis.wav",
+    "original_duration": 180.0,
+    "analysis_start": 0.0,
+    "analysis_duration": 180.0,
+    "sample_rate": 16000,
+    "channels": 1,
+    "speech_ratio": 0.922,
+    "rms_threshold": 2869.481,
+    "filters": "highpass=f=80,lowpass=f=7600,afftdn=nf=-25,dynaudnorm=f=150:g=15"
+  }
+}

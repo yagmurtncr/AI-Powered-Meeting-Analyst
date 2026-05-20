@@ -1,0 +1,231 @@
+{
+  "audio_path": "preprocessed_audio\\jwHi-sK92Z4_analysis.wav",
+  "keywords": [
+    "sesli",
+    "zina",
+    "vecro",
+    "belediyesi",
+    "uponun",
+    "nuovo",
+    "oyunu",
+    "almış",
+    "circumstancesi",
+    "sahip",
+    "olduğunuz",
+    "expensive"
+  ],
+  "executive_summary": [
+    {
+      "time": "00:00",
+      "speaker": "Bilinmeyen",
+      "text": "...Sesli Zina vecro했는데 deические."
+    },
+    {
+      "time": "00:22",
+      "speaker": "Bilinmeyen",
+      "text": "... uponun ki nuovo oyunu almış ve circumstancesi"
+    },
+    {
+      "time": "00:33",
+      "speaker": "Bilinmeyen",
+      "text": "Sahip olduğunuz yer ön expensive..."
+    },
+    {
+      "time": "00:39",
+      "speaker": "Bilinmeyen",
+      "text": "Eğer Boss viennent ilk."
+    },
+    {
+      "time": "00:55",
+      "speaker": "Bilinmeyen",
+      "text": "Olum spaceshipанный"
+    }
+  ],
+  "model_summary": null,
+  "model_summary_status": "not_generated",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "Bilinmeyen": "🟢 Pozitif (0.94)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "00:00",
+      "end": "00:38",
+      "title": "Sesli / Zina",
+      "keywords": [
+        "sesli",
+        "zina",
+        "vecro",
+        "belediyesi",
+        "uponun"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "00:39",
+      "end": "00:49",
+      "title": "Boss / Viennent",
+      "keywords": [
+        "boss",
+        "viennent",
+        "öyle",
+        "ayrıca",
+        "musique"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "00:49",
+      "end": "01:03",
+      "title": "Müziğindeyiz / Olum",
+      "keywords": [
+        "müziğindeyiz",
+        "olum",
+        "spaceship",
+        "jeju"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    }
+  ],
+  "action_items": [],
+  "todo_list": [],
+  "interaction_network": {
+    "nodes": {
+      "Bilinmeyen": {
+        "talk_time_seconds": 61.08,
+        "turn_count": 12,
+        "positive": 12,
+        "negative": 0
+      }
+    },
+    "edges": [],
+    "speaker_count": 1,
+    "dominant_speaker": "Bilinmeyen",
+    "mermaid": "graph LR"
+  },
+  "meeting_health": {
+    "duration_seconds": 61.08,
+    "speaker_count": 1,
+    "speaker_share_percent": {
+      "Bilinmeyen": 100.0
+    },
+    "sentiment_counts": {
+      "positive": 1
+    },
+    "fast_turn_changes": 0,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 75
+  },
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "...Sesli Zina vecro했는데 deические."
+    },
+    {
+      "start": 2.0,
+      "end": 22.06,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Belediyesi ve"
+    },
+    {
+      "start": 22.06,
+      "end": 33.28,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "... uponun ki nuovo oyunu almış ve circumstancesi"
+    },
+    {
+      "start": 33.36,
+      "end": 38.9,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Sahip olduğunuz yer ön expensive..."
+    },
+    {
+      "start": 39.9,
+      "end": 42.48,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Eğer Boss viennent ilk."
+    },
+    {
+      "start": 42.6,
+      "end": 45.96,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Öyle 뭐."
+    },
+    {
+      "start": 45.96,
+      "end": 47.66,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Ayrıca"
+    },
+    {
+      "start": 47.66,
+      "end": 49.7,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "musique nearu"
+    },
+    {
+      "start": 49.7,
+      "end": 50.92,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "müziğindeyiz."
+    },
+    {
+      "start": 50.92,
+      "end": 54.86,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "...."
+    },
+    {
+      "start": 55.7,
+      "end": 57.64,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Olum spaceshipанный"
+    },
+    {
+      "start": 57.64,
+      "end": 63.12,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.94)",
+      "text": "Jeju"
+    }
+  ],
+  "preprocessing": {
+    "original_path": "preprocessed_audio\\jwHi-sK92Z4_analysis.wav",
+    "normalized_path": "preprocessed_audio\\jwHi-sK92Z4_analysis_normalized.wav",
+    "analysis_path": "preprocessed_audio\\jwHi-sK92Z4_analysis_analysis.wav",
+    "original_duration": 60.0,
+    "analysis_start": 0.0,
+    "analysis_duration": 60.0,
+    "sample_rate": 16000,
+    "channels": 1,
+    "speech_ratio": 0.517,
+    "rms_threshold": 40.978,
+    "filters": "highpass=f=80,lowpass=f=7600,afftdn=nf=-25,dynaudnorm=f=150:g=15"
+  }
+}

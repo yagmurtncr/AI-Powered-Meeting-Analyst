@@ -1,0 +1,644 @@
+{
+  "audio_path": "dataset\\1060415.mp3",
+  "keywords": [
+    "burada",
+    "mehmet",
+    "bunun",
+    "şahin",
+    "belediyesi",
+    "şöyle",
+    "bunu",
+    "çalışması",
+    "konu",
+    "önceden",
+    "ilgili",
+    "konularda"
+  ],
+  "executive_summary": [
+    {
+      "time": "05:49",
+      "speaker": "SPEAKER_00",
+      "text": "Sokağı bulmasına rağmen Şahime Belediyesi'nin bu sorumluluğu büyük şehirde görmesini burada işlememiz gerekiyor."
+    },
+    {
+      "time": "07:36",
+      "speaker": "SPEAKER_00",
+      "text": "Şahin Bey belediyesi büyükşehir belediyesine mütaikiben bütün sorumluluğumu biz alıyoruz."
+    },
+    {
+      "time": "07:46",
+      "speaker": "SPEAKER_00",
+      "text": "oluşturuyoruz konu ilke belediye sorumluluğunda ise bile biz bunun sevkini sağlıyoruz."
+    },
+    {
+      "time": "07:51",
+      "speaker": "SPEAKER_00",
+      "text": "Ama Şahin Bey belediyesi bu konuyla ilgili hayır bunun talebini oluşturmayacaksınız bunu biz alabiliriz."
+    },
+    {
+      "time": "07:59",
+      "speaker": "SPEAKER_00",
+      "text": "Bunu biz oluşturabiliriz diyerekten burada bir verimliş olduğunuz gibi doğru bir analiz bir ayrım söz konusu oluyor Mehmet Bey."
+    }
+  ],
+  "model_summary": null,
+  "model_summary_status": "not_generated",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "SPEAKER_00": "🔴 Negatif (0.99)",
+    "SPEAKER_01": "🔴 Negatif (0.99)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "05:49",
+      "end": "06:09",
+      "title": "Aksiyon Maddeleri",
+      "keywords": [
+        "gerekiyor",
+        "sokağı",
+        "bulmasına",
+        "rağmen",
+        "şahime"
+      ],
+      "speakers": [
+        "SPEAKER_00"
+      ]
+    },
+    {
+      "start": "06:09",
+      "end": "06:30",
+      "title": "Burada / Olarak",
+      "keywords": [
+        "burada",
+        "olarak",
+        "sıkıntı",
+        "yaşanıyor",
+        "şimdi"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "06:30",
+      "end": "06:49",
+      "title": "Aksiyon Maddeleri",
+      "keywords": [
+        "onlar",
+        "bunun",
+        "şöyle",
+        "burayı",
+        "kreye"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "06:49",
+      "end": "06:59",
+      "title": "Diyorsunuz / Bizim",
+      "keywords": [
+        "diyorsunuz",
+        "bizim",
+        "sorunluğumuz",
+        "değil",
+        "ortada"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "06:59",
+      "end": "07:18",
+      "title": "Çalışması / Önceden",
+      "keywords": [
+        "çalışması",
+        "önceden",
+        "hani",
+        "gazba",
+        "gazki"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "07:19",
+      "end": "07:32",
+      "title": "Arasında / Yapmamış",
+      "keywords": [
+        "arasında",
+        "yapmamış",
+        "araştırdım",
+        "şimdi",
+        "sıkıntım"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "07:32",
+      "end": "07:40",
+      "title": "Vatandaş / Hadır",
+      "keywords": [
+        "vatandaş",
+        "hadır",
+        "oluyor",
+        "burada",
+        "şöyle"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "07:41",
+      "end": "07:58",
+      "title": "Konu / Ilgili",
+      "keywords": [
+        "konu",
+        "ilgili",
+        "bunun",
+        "bunu",
+        "şehit"
+      ],
+      "speakers": [
+        "SPEAKER_00"
+      ]
+    },
+    {
+      "start": "07:59",
+      "end": "08:24",
+      "title": "Konularda / Bunu",
+      "keywords": [
+        "konularda",
+        "bunu",
+        "oluşturabiliriz",
+        "diyerekten",
+        "burada"
+      ],
+      "speakers": [
+        "SPEAKER_00"
+      ]
+    },
+    {
+      "start": "08:24",
+      "end": "08:48",
+      "title": "Yazılı / Görüşüyorsunuz",
+      "keywords": [
+        "yazılı",
+        "görüşüyorsunuz",
+        "büyük",
+        "şehit",
+        "belediyesiyle"
+      ],
+      "speakers": [
+        "SPEAKER_00"
+      ]
+    }
+  ],
+  "action_items": [
+    {
+      "time": "05:49",
+      "owner": "SPEAKER_00",
+      "task": "Sokağı bulmasına rağmen Şahime Belediyesi'nin bu sorumluluğu büyük şehirde görmesini burada işlememiz gerekiyor",
+      "due_hint": null,
+      "source": "Sokağı bulmasına rağmen Şahime Belediyesi'nin bu sorumluluğu büyük şehirde görmesini burada işlememiz gerekiyor."
+    },
+    {
+      "time": "05:54",
+      "owner": "SPEAKER_00",
+      "task": "Çünkü yetkililerimiz de görüsüne sağlamakta sonra bu bilgiyi dökümanlarımıza ilgilenemiz gerekiyor",
+      "due_hint": null,
+      "source": "Çünkü yetkililerimiz de görüsüne sağlamakta sonra bu bilgiyi dökümanlarımıza ilgilenemiz gerekiyor."
+    },
+    {
+      "time": "06:41",
+      "owner": "siz",
+      "task": "Mi yapacaksınız, onlar mı yapacak",
+      "due_hint": null,
+      "source": "siz mi yapacaksınız, onlar mı yapacak artık ben onu bilemiyorum."
+    },
+    {
+      "time": "07:36",
+      "owner": "SPEAKER_00",
+      "task": "Şahin Bey belediyesi büyükşehir belediyesine mütaikiben bütün sorumluluğumu biz alıyoruz",
+      "due_hint": null,
+      "source": "Şahin Bey belediyesi büyükşehir belediyesine mütaikiben bütün sorumluluğumu biz alıyoruz."
+    },
+    {
+      "time": "07:46",
+      "owner": "SPEAKER_00",
+      "task": "Oluşturuyoruz konu ilke belediye sorumluluğunda ise bile biz bunun sevkini sağlıyoruz",
+      "due_hint": null,
+      "source": "oluşturuyoruz konu ilke belediye sorumluluğunda ise bile biz bunun sevkini sağlıyoruz."
+    }
+  ],
+  "todo_list": [
+    {
+      "id": "TODO-001",
+      "status": "open",
+      "priority": "normal",
+      "owner": "SPEAKER_00",
+      "task": "Sokağı bulmasına rağmen Şahime Belediyesi'nin bu sorumluluğu büyük şehirde görmesini burada işlememiz gerekiyor",
+      "due_hint": null,
+      "created_at": "05:49",
+      "source": "Sokağı bulmasına rağmen Şahime Belediyesi'nin bu sorumluluğu büyük şehirde görmesini burada işlememiz gerekiyor."
+    },
+    {
+      "id": "TODO-002",
+      "status": "open",
+      "priority": "normal",
+      "owner": "SPEAKER_00",
+      "task": "Çünkü yetkililerimiz de görüsüne sağlamakta sonra bu bilgiyi dökümanlarımıza ilgilenemiz gerekiyor",
+      "due_hint": null,
+      "created_at": "05:54",
+      "source": "Çünkü yetkililerimiz de görüsüne sağlamakta sonra bu bilgiyi dökümanlarımıza ilgilenemiz gerekiyor."
+    },
+    {
+      "id": "TODO-003",
+      "status": "open",
+      "priority": "normal",
+      "owner": "siz",
+      "task": "Mi yapacaksınız, onlar mı yapacak",
+      "due_hint": null,
+      "created_at": "06:41",
+      "source": "siz mi yapacaksınız, onlar mı yapacak artık ben onu bilemiyorum."
+    },
+    {
+      "id": "TODO-004",
+      "status": "open",
+      "priority": "normal",
+      "owner": "SPEAKER_00",
+      "task": "Şahin Bey belediyesi büyükşehir belediyesine mütaikiben bütün sorumluluğumu biz alıyoruz",
+      "due_hint": null,
+      "created_at": "07:36",
+      "source": "Şahin Bey belediyesi büyükşehir belediyesine mütaikiben bütün sorumluluğumu biz alıyoruz."
+    },
+    {
+      "id": "TODO-005",
+      "status": "open",
+      "priority": "normal",
+      "owner": "SPEAKER_00",
+      "task": "Oluşturuyoruz konu ilke belediye sorumluluğunda ise bile biz bunun sevkini sağlıyoruz",
+      "due_hint": null,
+      "created_at": "07:46",
+      "source": "oluşturuyoruz konu ilke belediye sorumluluğunda ise bile biz bunun sevkini sağlıyoruz."
+    }
+  ],
+  "interaction_network": {
+    "nodes": {
+      "SPEAKER_00": {
+        "talk_time_seconds": 103.64,
+        "turn_count": 21,
+        "positive": 0,
+        "negative": 21
+      },
+      "SPEAKER_01": {
+        "talk_time_seconds": 67.26,
+        "turn_count": 19,
+        "positive": 0,
+        "negative": 19
+      }
+    },
+    "edges": [
+      {
+        "source": "SPEAKER_00",
+        "target": "SPEAKER_01",
+        "turn_transitions": 2,
+        "fast_transitions": 2
+      },
+      {
+        "source": "SPEAKER_01",
+        "target": "SPEAKER_00",
+        "turn_transitions": 2,
+        "fast_transitions": 1
+      }
+    ],
+    "speaker_count": 2,
+    "dominant_speaker": "SPEAKER_00",
+    "mermaid": "graph LR\n    SPEAKER_00 -->|2 geçiş / 2 hızlı| SPEAKER_01\n    SPEAKER_01 -->|2 geçiş / 1 hızlı| SPEAKER_00"
+  },
+  "meeting_health": {
+    "duration_seconds": 170.9,
+    "speaker_count": 2,
+    "speaker_share_percent": {
+      "SPEAKER_00": 60.6,
+      "SPEAKER_01": 39.4
+    },
+    "sentiment_counts": {
+      "negative": 2
+    },
+    "fast_turn_changes": 3,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 34
+  },
+  "transcript": [
+    {
+      "start": 349.0,
+      "end": 354.74,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Sokağı bulmasına rağmen Şahime Belediyesi'nin bu sorumluluğu büyük şehirde görmesini burada işlememiz gerekiyor."
+    },
+    {
+      "start": 354.74,
+      "end": 359.66,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Çünkü yetkililerimiz de görüsüne sağlamakta sonra bu bilgiyi dökümanlarımıza ilgilenemiz gerekiyor."
+    },
+    {
+      "start": 359.66,
+      "end": 363.92,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bilerseniz yetkili kişinin iletişim numarasını paylaşabilirsiniz."
+    },
+    {
+      "start": 363.92,
+      "end": 369.6,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Gerekli tarafınıza dönüşler sağlaması da bu konu hapishamlı şekilde çözme kavuşturulursun Mehmet Bey."
+    },
+    {
+      "start": 369.6,
+      "end": 373.66,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Şimdi ben şöyle sizin kurumlara aranızdaki sorunu bilemem."
+    },
+    {
+      "start": 373.66,
+      "end": 378.08,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Benim burada kebapatandaşı olarak da mağduriyetimizin önlenmez."
+    },
+    {
+      "start": 378.3,
+      "end": 385.58,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Burada yani şey olarak çocuklar okula gidiyor, sıkıntı yaşanıyor, araçlarda sıkıntı yaşanıyor."
+    },
+    {
+      "start": 385.58,
+      "end": 390.52,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Demek ki anlatılan mezunlar yapılacak yer 150 metre kadar bir yol."
+    },
+    {
+      "start": 390.52,
+      "end": 401.18,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yani bunun bir kri yani şöyle burayı bir kreye de gönderip önce bir düzey attırıp bir mucizlatıp sana da zit alışan vasiteler geldiğinde de"
+    },
+    {
+      "start": 401.18,
+      "end": 404.58,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "siz mi yapacaksınız, onlar mı yapacak artık ben onu bilemiyorum."
+    },
+    {
+      "start": 404.58,
+      "end": 407.38,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Çünkü bunu önceden de böyle bir sorun haline gelmişti."
+    },
+    {
+      "start": 407.6,
+      "end": 409.38,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Onlar diyor ki biz oraya girmiyoruz."
+    },
+    {
+      "start": 409.38,
+      "end": 411.78,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Siz diyorsunuz ki bu bizim sorunluğumuz da değil."
+    },
+    {
+      "start": 411.78,
+      "end": 413.78,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "İş ortada girip geliyoruz."
+    },
+    {
+      "start": 414.9,
+      "end": 416.5,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yani bunun sözünden nasıl olacak."
+    },
+    {
+      "start": 416.5,
+      "end": 419.74,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Önceden bir kurum çalışması yapılmadığını biliyoruz."
+    },
+    {
+      "start": 419.74,
+      "end": 426.14,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Önceden hani bir gazba çalışması, bir gazki çalışması, bir Türk telekom çalışması."
+    },
+    {
+      "start": 426.14,
+      "end": 427.94,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Siz de şöyle bir şey söyleyeyim."
+    },
+    {
+      "start": 427.94,
+      "end": 435.66,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bu bölgede hiç Şahin Bey bu ara arten yollarda çalışma yaptı mı bugüne kadar?"
+    },
+    {
+      "start": 437.66,
+      "end": 438.14,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yapmadım."
+    },
+    {
+      "start": 439.22,
+      "end": 440.7,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yapmamış ben araştırdım yani."
+    },
+    {
+      "start": 441.46,
+      "end": 443.86,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yani şimdi sıkıntım şurada bilmiyorum."
+    },
+    {
+      "start": 443.86,
+      "end": 450.5,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bene diye iki belediye arasında ikiniz de büyükşehir ilçi belediyesi arasında böyle bir şey var."
+    },
+    {
+      "start": 450.5,
+      "end": 452.22,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Yani bir anlaşmazlık gibi bir şey var mı?"
+    },
+    {
+      "start": 452.22,
+      "end": 452.82,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Vatandaş mı?"
+    },
+    {
+      "start": 452.82,
+      "end": 453.5,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hadır oluyor burada."
+    },
+    {
+      "start": 453.98,
+      "end": 455.78,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Şöyle bir durum iletin Mehmet Bey."
+    },
+    {
+      "start": 456.02,
+      "end": 460.98,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Şahin Bey belediyesi büyükşehir belediyesine mütaikiben bütün sorumluluğumu biz alıyoruz."
+    },
+    {
+      "start": 461.46,
+      "end": 466.9,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bir şehit kâmi belediyesinde bir konu olduğuna Mehmet Bey mesela bu sokakla ilgili bu sokağın sarabini"
+    },
+    {
+      "start": 466.9,
+      "end": 471.78,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "oluşturuyoruz konu ilke belediye sorumluluğunda ise bile biz bunun sevkini sağlıyoruz."
+    },
+    {
+      "start": 471.78,
+      "end": 476.98,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ama Şahin Bey belediyesi bu konuyla ilgili hayır bunun talebini oluşturmayacaksınız bunu biz alabiliriz."
+    },
+    {
+      "start": 477.14,
+      "end": 478.58,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Siz bize bunu biletmeyin."
+    },
+    {
+      "start": 479.06,
+      "end": 485.54,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bunu biz oluşturabiliriz diyerekten burada bir verimliş olduğunuz gibi doğru bir analiz bir ayrım söz konusu oluyor Mehmet Bey."
+    },
+    {
+      "start": 485.9,
+      "end": 493.26,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Bundan dolayı da biz bu konularda bu ayrıntılı konularda devlet işi kalarak geride kalaraktan Şahin Bey belediyesiyle vatandaşımız"
+    },
+    {
+      "start": 493.42,
+      "end": 496.62,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "ilerlemesi gerektiği bilgisayarın maalesef vermek zorunda kalıyoruz."
+    },
+    {
+      "start": 497.02,
+      "end": 504.62,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Anladım ama ben size da bu konularda o kulun çevresinde sürekli yaşanan problemler çerçezen bir sonuç yok."
+    },
+    {
+      "start": 504.78,
+      "end": 509.18,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Büyük şehit belediyesiyle görüşüyorsunuz Şahin Bey ile görüşüyorsunuz bir sonuçla bağlanmıyor."
+    },
+    {
+      "start": 509.42,
+      "end": 520.78,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ama bunun en sağlığı kapsamlıyor mu Mehmet Bey belediyeye sen iştene biz zaten giderek yazılı bir talebde bulunan aktan bir yazılı evraksal."
+    },
+    {
+      "start": 520.78,
+      "end": 527.18,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Hani kuhunla ilgili yazılı biriyle görüşerekten bir sürü başlatabilirsiniz."
+    },
+    {
+      "start": 527.42,
+      "end": 528.7,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Oradan eğer ki."
+    }
+  ],
+  "preprocessing": {
+    "original_path": "dataset\\1060415.mp3",
+    "normalized_path": "preprocessed_audio\\1060415_normalized.wav",
+    "analysis_path": "preprocessed_audio\\1060415_analysis.wav",
+    "original_duration": 1036.566,
+    "analysis_start": 349.0,
+    "analysis_duration": 180.0,
+    "sample_rate": 16000,
+    "channels": 1,
+    "speech_ratio": 0.9,
+    "rms_threshold": 2345.905,
+    "filters": "highpass=f=80,lowpass=f=7600,afftdn=nf=-25,dynaudnorm=f=150:g=15"
+  }
+}

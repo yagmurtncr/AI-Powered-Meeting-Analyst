@@ -1,0 +1,26 @@
+# Ortam Değişkenleri
+.env
+
+# Python Sanal Ortam
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Ses ve Veri Dosyaları (Geçici)
+*.wav
+*.mp3
+*.mp4
+data/
+uploads/
+preprocessed_audio/
+
+# Local dataset/cache outputs
+dataset/raw/
+dataset/local_external/
+dataset/test_audio/common_voice_samples/
+dataset/test_audio/common_voice_synthetic/
+
+# Downloaded third-party binaries
+ffmpeg.zip
+ffmpeg_temp/

@@ -1,0 +1,94 @@
+{
+  "audio_path": "dataset\\local_external\\youtube\\jwHi-sK92Z4_speech.wav",
+  "keywords": [
+    "sonraki",
+    "videoda",
+    "görüşürüz"
+  ],
+  "executive_summary": [
+    {
+      "time": "02:55",
+      "speaker": "Bilinmeyen",
+      "text": "Bir sonraki videoda görüşürüz."
+    }
+  ],
+  "model_summary": null,
+  "model_summary_status": "not_generated",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "Bilinmeyen": "🟢 Pozitif (0.99)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "02:55",
+      "end": "02:57",
+      "title": "Sonraki / Videoda",
+      "keywords": [
+        "sonraki",
+        "videoda",
+        "görüşürüz"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    }
+  ],
+  "action_items": [],
+  "todo_list": [],
+  "interaction_network": {
+    "nodes": {
+      "Bilinmeyen": {
+        "talk_time_seconds": 2.0,
+        "turn_count": 1,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    "edges": [],
+    "speaker_count": 1,
+    "dominant_speaker": "Bilinmeyen",
+    "mermaid": "graph LR"
+  },
+  "meeting_health": {
+    "duration_seconds": 2.0,
+    "speaker_count": 1,
+    "speaker_share_percent": {
+      "Bilinmeyen": 100.0
+    },
+    "sentiment_counts": {
+      "positive": 1
+    },
+    "fast_turn_changes": 0,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 75
+  },
+  "transcript": [
+    {
+      "start": 175.14,
+      "end": 177.14,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🟢 Pozitif (0.99)",
+      "text": "Bir sonraki videoda görüşürüz."
+    }
+  ],
+  "preprocessing": {
+    "original_path": "dataset\\local_external\\youtube\\jwHi-sK92Z4_speech.wav",
+    "normalized_path": "preprocessed_audio\\jwHi-sK92Z4_speech_normalized.wav",
+    "analysis_path": "preprocessed_audio\\jwHi-sK92Z4_speech_analysis.wav",
+    "original_duration": 180.0,
+    "analysis_start": 0.0,
+    "analysis_duration": 180.0,
+    "sample_rate": 16000,
+    "channels": 1,
+    "speech_ratio": 0.489,
+    "rms_threshold": 20.636,
+    "filters": "highpass=f=80,lowpass=f=7600,afftdn=nf=-25,dynaudnorm=f=150:g=15"
+  }
+}

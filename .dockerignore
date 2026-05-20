@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+ffmpeg.zip
+ffmpeg_temp/
+memory/
+uploads/
+outputs/
+dataset/

@@ -1,0 +1,484 @@
+{
+  "audio_path": "dataset/1059856.mp3",
+  "keywords": [
+    "arıtma",
+    "arama",
+    "talebinizi",
+    "yeşilvadi",
+    "tesisi",
+    "geliyor",
+    "burada",
+    "bülent",
+    "olun",
+    "hayırlı",
+    "teşekkür",
+    "ederim"
+  ],
+  "executive_summary": [
+    {
+      "time": "00:57",
+      "speaker": "SPEAKER_01",
+      "text": "tesisi var burada. Arıtma tesisinden geliyor koku."
+    },
+    {
+      "time": "01:59",
+      "speaker": "SPEAKER_00",
+      "text": "Havalanı yolu üzeri. Talebinizi oluşturuyorum."
+    },
+    {
+      "time": "02:13",
+      "speaker": "SPEAKER_00",
+      "text": "Ben şikayet talebinizi oluşturdum. Konuyla alakalı"
+    },
+    {
+      "time": "02:17",
+      "speaker": "SPEAKER_00",
+      "text": "müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız"
+    },
+    {
+      "time": "02:21",
+      "speaker": "SPEAKER_00",
+      "text": "için teşekkür ederim. Hayırlı geceler dilerim. Sağ olun."
+    }
+  ],
+  "model_summary": "- [00:36] SPEAKER_01: Ben bunu özellikle Fatma Şahin'e\n- [00:57] SPEAKER_01: Arıtma tesisinden geliyor koku.\n- [01:09] SPEAKER_01: Arıtma tesisi değil mi?\n- [01:24] SPEAKER_00: Homurla alakalı müdahale talep\n- [02:13] SPEAKER_00: Ben şikayet talebinizi oluşturdum.",
+  "model_summary_status": "ok",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "SPEAKER_00": "🟢 Pozitif (0.51)",
+    "SPEAKER_01": "🔴 Negatif (0.85)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "00:00",
+      "end": "00:16",
+      "title": "Adres ve Konum Bilgisi",
+      "keywords": [
+        "arama",
+        "hayırlı",
+        "akşamlar",
+        "teşekkür",
+        "ederim"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:16",
+      "end": "00:33",
+      "title": "Şikayet ve Problem Tanımı",
+      "keywords": [
+        "bağlı",
+        "gaskiyen",
+        "evimizde",
+        "kokudan",
+        "yatamıyoruz"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:33",
+      "end": "00:48",
+      "title": "Özellikle / Burada",
+      "keywords": [
+        "özellikle",
+        "burada",
+        "anlar",
+        "size",
+        "bildiri"
+      ],
+      "speakers": [
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:48",
+      "end": "01:29",
+      "title": "Talep ve Müdahale Süreci",
+      "keywords": [
+        "arıtma",
+        "öğrenebilir",
+        "miyim",
+        "bülent",
+        "ekinci",
+        "tesisi"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "01:29",
+      "end": "02:21",
+      "title": "Adres ve Konum Bilgisi",
+      "keywords": [
+        "etmektedir",
+        "olun",
+        "ablacığım",
+        "talebinizi",
+        "oluşturmaktayım",
+        "mahallesi"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "02:21",
+      "end": "02:26",
+      "title": "Teşekkür / Ederim",
+      "keywords": [
+        "teşekkür",
+        "ederim",
+        "hayırlı",
+        "geceler",
+        "dilerim"
+      ],
+      "speakers": [
+        "SPEAKER_00"
+      ]
+    }
+  ],
+  "action_items": [
+    {
+      "time": "01:24",
+      "owner": "SPEAKER_00",
+      "task": "Belirtmektedir. Aynen. Homurla alakalı müdahale talep",
+      "due_hint": null,
+      "source": "belirtmektedir. Aynen. Homurla alakalı müdahale talep"
+    },
+    {
+      "time": "01:59",
+      "owner": "SPEAKER_00",
+      "task": "Havalanı yolu üzeri. Talebinizi oluşturuyorum",
+      "due_hint": null,
+      "source": "Havalanı yolu üzeri. Talebinizi oluşturuyorum."
+    },
+    {
+      "time": "02:13",
+      "owner": "SPEAKER_00",
+      "task": "Ben şikayet talebinizi oluşturdum",
+      "due_hint": null,
+      "source": "Ben şikayet talebinizi oluşturdum. Konuyla alakalı"
+    },
+    {
+      "time": "02:17",
+      "owner": "SPEAKER_00",
+      "task": "Müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız",
+      "due_hint": null,
+      "source": "müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız"
+    }
+  ],
+  "todo_list": [
+    {
+      "id": "TODO-001",
+      "status": "open",
+      "priority": "medium",
+      "owner": "SPEAKER_00",
+      "task": "Belirtmektedir. Aynen. Homurla alakalı müdahale talep",
+      "due_hint": null,
+      "created_at": "01:24",
+      "source": "belirtmektedir. Aynen. Homurla alakalı müdahale talep"
+    },
+    {
+      "id": "TODO-002",
+      "status": "open",
+      "priority": "normal",
+      "owner": "SPEAKER_00",
+      "task": "Havalanı yolu üzeri. Talebinizi oluşturuyorum",
+      "due_hint": null,
+      "created_at": "01:59",
+      "source": "Havalanı yolu üzeri. Talebinizi oluşturuyorum."
+    },
+    {
+      "id": "TODO-003",
+      "status": "open",
+      "priority": "high",
+      "owner": "SPEAKER_00",
+      "task": "Ben şikayet talebinizi oluşturdum",
+      "due_hint": null,
+      "created_at": "02:13",
+      "source": "Ben şikayet talebinizi oluşturdum. Konuyla alakalı"
+    },
+    {
+      "id": "TODO-004",
+      "status": "open",
+      "priority": "medium",
+      "owner": "SPEAKER_00",
+      "task": "Müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız",
+      "due_hint": null,
+      "created_at": "02:17",
+      "source": "müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız"
+    }
+  ],
+  "interaction_network": {
+    "nodes": {
+      "SPEAKER_00": {
+        "talk_time_seconds": 57.48,
+        "turn_count": 11,
+        "positive": 4,
+        "negative": 7
+      },
+      "SPEAKER_01": {
+        "talk_time_seconds": 76.76,
+        "turn_count": 18,
+        "positive": 7,
+        "negative": 11
+      }
+    },
+    "edges": [
+      {
+        "source": "SPEAKER_00",
+        "target": "SPEAKER_01",
+        "turn_transitions": 5,
+        "fast_transitions": 4
+      },
+      {
+        "source": "SPEAKER_01",
+        "target": "SPEAKER_00",
+        "turn_transitions": 5,
+        "fast_transitions": 5
+      }
+    ],
+    "speaker_count": 2,
+    "dominant_speaker": "SPEAKER_01",
+    "mermaid": "graph LR\n    SPEAKER_00 -->|5 geçiş / 4 hızlı| SPEAKER_01\n    SPEAKER_01 -->|5 geçiş / 5 hızlı| SPEAKER_00"
+  },
+  "meeting_health": {
+    "duration_seconds": 134.24,
+    "speaker_count": 2,
+    "speaker_share_percent": {
+      "SPEAKER_00": 42.8,
+      "SPEAKER_01": 57.2
+    },
+    "sentiment_counts": {
+      "positive": 1,
+      "negative": 1
+    },
+    "fast_turn_changes": 9,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 47
+  },
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🟢 Pozitif (0.51)",
+      "text": "Arama. Arama. Arama. Arama."
+    },
+    {
+      "start": 4.0,
+      "end": 9.68,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.65)",
+      "text": "Hayırlı akşamlar. Teşekkür ederim. Ya bu Yeşilvadi"
+    },
+    {
+      "start": 9.68,
+      "end": 12.72,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.85)",
+      "text": "Barenk Mahallesi'nin karşı tarafında arıtma tesisi var."
+    },
+    {
+      "start": 12.72,
+      "end": 16.88,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Ya buradan aşırı derece koku geliyor. Saat bir olmuş biz"
+    },
+    {
+      "start": 16.88,
+      "end": 22.4,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "evimizde kokudan yatamıyoruz ya. Logarlarım mı? Neyin"
+    },
+    {
+      "start": 22.4,
+      "end": 25.68,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.93)",
+      "text": "kapanı açılar bilmiyorum. Allah bizi burada lasa da"
+    },
+    {
+      "start": 25.68,
+      "end": 30.72,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.89)",
+      "text": "kurtulsat. Nereye bağlı bu? Eee bahsettiğiniz yer Gaskiyen"
+    },
+    {
+      "start": 30.72,
+      "end": 33.72,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.86)",
+      "text": "bağlıdır. Evet. Gaskiyen bağlı. Ben bunun için"
+    },
+    {
+      "start": 33.72,
+      "end": 36.8,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.62)",
+      "text": "özellikle burada şu anlar size ne bildiri yapıyorum? Gayita"
+    },
+    {
+      "start": 36.8,
+      "end": 39.72,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "ben ne alıyorum? Ben bunu özellikle Fatma Şahin'e"
+    },
+    {
+      "start": 39.72,
+      "end": 44.0,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.74)",
+      "text": "bildireceğim yahu artık yarın. Biz bir üç günden beri yediğimiz"
+    },
+    {
+      "start": 44.0,
+      "end": 48.32,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.99)",
+      "text": "içtiğimiz burnumuzdan geliyor ya. Isim, soyutumu"
+    },
+    {
+      "start": 48.32,
+      "end": 53.44,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.80)",
+      "text": "öğrenebilir miyim? Bülent Ekinci. Talebinizi"
+    },
+    {
+      "start": 53.44,
+      "end": 57.12,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.92)",
+      "text": "oluşturuyorum. Abla bir oluşturun. Bu şey arıtma"
+    },
+    {
+      "start": 57.12,
+      "end": 60.0,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.85)",
+      "text": "tesisi var burada. Arıtma tesisinden geliyor koku."
+    },
+    {
+      "start": 60.0,
+      "end": 69.56,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.99)",
+      "text": "Anlıyorum. Vatandaş Büyükşehir Belediyesi Gaskiy'e ait."
+    },
+    {
+      "start": 69.56,
+      "end": 74.56,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.69)",
+      "text": "Arıtma tesisi değil mi? Arıtma tesisinin üç gündür"
+    },
+    {
+      "start": 74.56,
+      "end": 80.08,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (1.00)",
+      "text": "logar kapaklarını açtığından ötürü aşırı kötü kokuların"
+    },
+    {
+      "start": 80.08,
+      "end": 84.0,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.93)",
+      "text": "olduğunu evde oturamadıklarını gece yatamadıklarını"
+    },
+    {
+      "start": 84.0,
+      "end": 89.76,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.79)",
+      "text": "belirtmektedir. Aynen. Homurla alakalı müdahale talep"
+    },
+    {
+      "start": 89.76,
+      "end": 93.52,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🟢 Pozitif (0.90)",
+      "text": "etmektedir. Sağ olun ablacığım. Talebinizi"
+    },
+    {
+      "start": 93.52,
+      "end": 96.88,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🟢 Pozitif (0.98)",
+      "text": "oluşturmaktayım Bülent Bey."
+    },
+    {
+      "start": 102.0,
+      "end": 108.88,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.80)",
+      "text": "Buranın açık adresini rica ediyorum. Burası benim oturduğum"
+    },
+    {
+      "start": 108.88,
+      "end": 112.92,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.85)",
+      "text": "mevki Yeşilvadi konutları Gaziantep Şahin Bey, Farak"
+    },
+    {
+      "start": 112.92,
+      "end": 119.04,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.92)",
+      "text": "Mahallesi Yeşilvadi konutları. Bu yolun öbür tarafında."
+    },
+    {
+      "start": 119.04,
+      "end": 126.68,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.57)",
+      "text": "Havalanı yolu üzeri. Talebinizi oluşturuyorum."
+    },
+    {
+      "start": 133.84,
+      "end": 137.68,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.96)",
+      "text": "Ben şikayet talebinizi oluşturdum. Konuyla alakalı"
+    },
+    {
+      "start": 137.68,
+      "end": 141.84,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🟢 Pozitif (0.67)",
+      "text": "müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız"
+    },
+    {
+      "start": 141.84,
+      "end": 146.52,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🟢 Pozitif (0.93)",
+      "text": "için teşekkür ederim. Hayırlı geceler dilerim. Sağ olun."
+    }
+  ],
+  "speaker_aliases": {
+    "SPEAKER_00": "SPEAKER_00"
+  }
+}

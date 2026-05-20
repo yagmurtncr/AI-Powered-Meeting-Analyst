@@ -1,0 +1,853 @@
+AI-Powered Meeting Analyst - Proje İlerleme ve Teknik Kararlar
+================================================================
+
+1. Projenin Amacı
+-----------------
+Bu proje, toplantı veya çağrı seslerini local-first çalışan bir analiz sistemine
+dönüştürmeyi hedefler. Sistem ses dosyasından konuşmacıları ayırır, metne çevirir,
+konuşmacı bazlı duygu analizi yapar, toplantı özeti çıkarır, to-do list üretir,
+konu zaman çizelgesi oluşturur ve geçmiş toplantılarda arama yapılmasını sağlar.
+
+Ana hedef:
+- Fireflies/Otter benzeri bir deneyimi gizlilik odaklı ve Türkçe ağırlıklı şekilde local ortamda kurmak.
+- LLM'i ana çözüm değil, gerektiğinde fallback/ileri yorumlama katmanı olarak kullanmak.
+- Real-time akışa geçebilecek modüler bir mimari hazırlamak.
+
+
+2. Şu Anki Pipeline
+-------------------
+Mevcut batch analiz akışı:
+
+Ses dosyası
+-> Whisper ile transcription
+-> Pyannote ile speaker diarization
+-> Zaman bazlı transcript-speaker hizalama
+-> Konuşmacı bazlı duygu analizi
+-> Özet / to-do / konu / karar / sağlık skoru çıkarımı
+-> JSON + Markdown rapor
+-> Opsiyonel Elasticsearch index
+-> FastAPI UI üzerinden görüntüleme ve arama
+
+Real-time hazırlık akışı:
+
+Canlı segment
+-> RealtimeMeetingSession
+-> incremental snapshot
+-> todo_detected event
+-> ileride WebSocket üzerinden UI'a canlı gönderim
+
+
+3. Kullanılan Modeller
+----------------------
+
+Speech-to-Text:
+- Model: openai-whisper
+- Varsayılan: medium
+- Dil: tr
+- Amaç: Ses dosyasını Türkçe metne çevirmek.
+
+Speaker Diarization:
+- Model: pyannote/speaker-diarization-3.1
+- Amaç: Kim ne zaman konuştu bilgisini çıkarmak.
+- Not: Sistem iki konuşmacıya sabit değil. SPEAKER_00, SPEAKER_01, SPEAKER_02... şeklinde dinamik çalışır.
+
+Duygu Analizi:
+- Model: savasy/bert-base-turkish-sentiment-cased
+- İlk yaklaşım: Her segment için duygu analizi.
+- Güncel yaklaşım: Her konuşmacının tüm segmentleri birleştirilip konuşmacı bazlı duygu analizi.
+- Neden değiştirildi:
+  - Segment başına analiz daha pahalı.
+  - Kısa segmentlerde duygu sonucu gürültülü olabiliyor.
+  - Konuşmacı bazlı duygu, toplantı sağlığı için daha gerçekçi bir sinyal.
+
+Özetleme:
+- Güncel model: TURKCELL/roberta-base-turkish-uncased
+- Kullanım şekli: Extractive summarization.
+- Amaç: Tüm toplantıdaki aday cümleleri temsil vektörlerine çevirip en merkezî/önemli cümleleri seçmek.
+- Neden bu yaklaşım:
+  - Toplantı notlarında uydurma bilgi üretmek çok riskli.
+  - Extractive yöntem, özet cümlelerini doğrudan toplantıdan seçtiği için daha güvenli.
+  - LLM veya generative summarization modellerinin halüsinasyon riskini azaltır.
+
+Opsiyonel LLM fallback:
+- Önerilen local model: llama3.1:8b via Ollama
+- Kullanım amacı:
+  - Ana özetleme modeli başarısız olursa fallback.
+  - Daha karmaşık yorumlama, risk analizi, takip soruları gibi ileri analizler.
+- Şu an varsayılan olarak kapalı:
+  - ENABLE_LLM_FALLBACK=false
+
+
+4. Denenen Özetleme Modelleri ve Sonuçlar
+-----------------------------------------
+
+Deneme 1:
+- Model: ozcangundes/mt5-small-turkish-summarization
+- Tür: Abstractive / generative summarization
+- Sonuç:
+  - Teknik olarak çalıştı.
+  - Fakat kısa toplantı metninde metinde olmayan kişi/olay üretti.
+  - Örnekte "Cumhurbaşkanı Recep Tayyip Erdoğan" gibi toplantıda geçmeyen ifadeler üretti.
+- Karar:
+  - Toplantı analizi için güvenli bulunmadı.
+  - Varsayılan model olarak kullanılmadı.
+
+Deneme 2:
+- Model: savasy/mt5-mlsum-turkish-summarization
+- Tür: Abstractive / generative summarization
+- Sonuç:
+  - Teknik olarak çalıştı.
+  - Ancak haber verisi kaynaklı halüsinasyon yaptı.
+  - Örnekte toplantı ile ilgisiz "Fenerbahçe / Beşiktaş" ifadeleri üretti.
+- Karar:
+  - Toplantı notları için riskli bulundu.
+  - Varsayılan model olarak kullanılmadı.
+
+Deneme 3:
+- Model: TURKCELL/roberta-base-turkish-uncased
+- Tür: Encoder model
+- Kullanım: Extractive summarization
+- Sonuç:
+  - Metinde olmayan yeni olay/kişi üretmedi.
+  - Toplantıdan önemli cümleleri seçti.
+  - Özellikle şikayet, müdahale, görev ve karar sinyallerini yakalamada daha güvenli davrandı.
+- Karar:
+  - Varsayılan özetleme katmanı olarak seçildi.
+
+
+5. Chunk ile Özet mi, Tüm Metin ile Özet mi?
+--------------------------------------------
+
+Bu konuda karar model tipine göre değişir.
+
+Generative summarization veya LLM için:
+- Tüm toplantıyı tek seferde vermek her zaman iyi değildir.
+- Token limiti, bağlam kaybı, maliyet ve halüsinasyon riski oluşabilir.
+- Uzun toplantılarda chunk -> ara özet -> final özet yaklaşımı daha yönetilebilir olabilir.
+
+Extractive encoder yaklaşımı için:
+- Mevcut sistemde daha doğru yaklaşım tüm toplantıdaki aday cümleleri birlikte değerlendirmektir.
+- Şu anki TURKCELL encoder tabanlı sistem bu mantığa daha yakındır.
+- Segmentleri/chunkları ayrı ayrı özetleyip sonra birleştirmek yerine, tüm transcript içinden önemli cümleleri seçer.
+
+Mevcut karar:
+- Varsayılan özet: Tüm toplantı aday cümleleri üzerinden extractive seçim.
+- LLM fallback: Gerekirse uzun metinlerde chunk stratejisiyle kullanılabilir.
+
+
+6. Toplantı Sağlığı Skoru
+-------------------------
+
+Skor 0-100 aralığında hesaplanır.
+
+Mevcut sinyaller:
+- Başlangıç skoru: 70
+- Konuşmacı bazlı pozitif duygu oranı: en fazla +20
+- Konuşmacı bazlı negatif duygu oranı: en fazla -30
+- Hızlı konuşmacı geçişleri / olası bölünmeler: en fazla -20
+- Dominant konuşmacı cezası:
+  - Bir konuşmacı toplam konuşma süresinin %65 üstüne çıkarsa ceza uygulanır.
+
+Neden konuşmacı bazlı duygu:
+- Toplantı sağlığı segmentlerin tek tek duygu skorundan çok konuşmacıların genel tavrıyla ilgilidir.
+- Bu yüzden sentiment modeli konuşmacı başına çalıştırılır.
+
+
+7. Storage ve Arama Kararı
+--------------------------
+
+Önerilen mimari:
+
+SQLite/PostgreSQL = ana veri kaynağı
+Elasticsearch    = arama ve filtreleme indeksi
+JSON outputs     = geliştirme/debug çıktısı
+
+Neden sadece Elasticsearch değil:
+- Elasticsearch çok iyi bir arama motorudur.
+- Fakat canonical data store olarak kullanmak doğru değildir.
+- To-do durumu, meeting metadata, speaker bilgileri, event geçmişi gibi kayıtlar ilişkisel veritabanında daha güvenli yönetilir.
+
+Neden MongoDB şu an öncelikli değil:
+- Veriler doğal olarak ilişkisel:
+  - meeting
+  - segment
+  - speaker
+  - todo
+  - topic
+  - event
+- Bu yapı SQLite/PostgreSQL'e daha temiz oturur.
+
+Karar:
+- Şimdilik JSON + Elasticsearch.
+- Bir sonraki sürdürülebilir adım: SQLite.
+- Ürünleşme aşamasında: PostgreSQL + Elasticsearch.
+
+
+8. UI ve API Durumu
+-------------------
+
+Mevcut UI:
+- FastAPI static UI
+- Rapor listesi
+- Ses yükleme
+- Local/Elastic arama
+- Rapor detay görünümü
+- Konuşmacı duygu görünümü
+- Model özeti görünümü
+- To-do list
+- Topic timeline
+- Real-time segment demo
+
+Mevcut endpointler:
+- GET  /api/health
+- GET  /api/reports
+- GET  /api/reports/{meeting_id}
+- POST /api/analyze
+- POST /api/index/local
+- POST /api/index/elastic
+- GET  /api/search?q=...&backend=local
+- GET  /api/search?q=...&backend=elastic
+- POST /api/realtime/{meeting_id}/segment
+- GET  /api/realtime/{meeting_id}
+- WS   /ws/realtime/{meeting_id}
+
+
+9. Docker ve Local Çalışma Kararı
+---------------------------------
+
+Geliştirme için önerilen çalışma şekli:
+
+Elasticsearch -> Docker
+FastAPI       -> local venv
+ML modeller   -> local Hugging Face cache
+
+Neden:
+- ML bağımlılıkları ağır.
+- API image build süresi uzun olabilir.
+- Elasticsearch container olarak izole ve yönetilebilir çalışır.
+
+Komut:
+docker compose -f docker-compose.elasticsearch.yml up -d
+
+API:
+.\venv\Scripts\python.exe -m uvicorn api_app:app --host 127.0.0.1 --port 8000
+
+
+10. Sonraki Plan
+----------------
+
+Kısa vadeli:
+1. SQLite ana veri katmanını ekle. [TAMAMLANDI]
+2. Analiz sonrası JSON yanında SQLite'a da kayıt at. [TAMAMLANDI]
+3. UI'da meeting detail ekranını geliştirmek. [KISMEN TAMAMLANDI: dashboard, graph, timeline]
+4. To-do durum güncelleme eklemek: open / done / ignored. [TAMAMLANDI]
+5. Elasticsearch indexlemeyi meeting bazlı filtreli hale getirmek. [KISMEN TAMAMLANDI: meeting_id ve speaker filtreleri]
+
+Orta vadeli:
+1. FastAPI WebSocket akışını gerçek mikrofon girdisine bağlamak.
+2. Browser microphone API veya WebRTC ile canlı ses almak.
+3. Streaming STT için faster-whisper / whisper.cpp denemek.
+4. Real-time dashboard'da anlık todo_detected event kartları göstermek.
+
+Uzun vadeli:
+1. PostgreSQL + Elasticsearch mimarisine geçmek.
+2. Kullanıcı / proje / toplantı kavramlarını eklemek.
+3. Türkçe domain adaptasyonu yapmak.
+4. Topic tracking'i semantic clustering ile güçlendirmek.
+5. LLM'i sadece karar/risk/takip sorusu gibi karmaşık görevlerde kullanmak.
+
+
+11. Son Eklenenler
+------------------
+
+UI Dashboard:
+- Konuşmacı dağılımı bar chart olarak gösteriliyor.
+- Speaker interaction network SVG graph olarak çiziliyor.
+- Hızlı geçişler kırmızı edge ile temsil ediliyor.
+- Topic timeline ayrı bir dashboard bloğu olarak gösteriliyor.
+
+SQLite:
+- data/meeting_analyst.db eklendi.
+- meetings, segments, todos, topics tabloları oluşturuldu.
+- Yeni analizler JSON yanında SQLite'a da yazılıyor.
+- Rapor listesi önce SQLite'tan okunuyor, yoksa JSON fallback kullanıyor.
+- To-do durumları UI üzerinden open / done / ignored olarak güncellenebiliyor.
+
+Elasticsearch Filtreleri:
+- /api/search endpointine meeting_id ve speaker filtreleri eklendi.
+- Local fallback arama da aynı filtreleri destekliyor.
+
+Semantic Topic Tracking:
+- Topic pencereleri Turkcell encoder embedding'i ile karşılaştırılıyor.
+- Benzer ve aynı başlıklı pencereler birleştiriliyor.
+- Başlıklar domain sinyallerine göre daha insansı hale getirildi:
+  - Şikayet ve Problem Tanımı
+  - Adres ve Konum Bilgisi
+  - Talep ve Müdahale Süreci
+  - Aksiyon Maddeleri
+
+Speaker Identity:
+- Manual speaker alias altyapısı eklendi.
+- UI'da SPEAKER_00 gibi etiketlere kullanıcı adı verilebilir.
+- SQLite içinde speaker_aliases tablosu oluşturuldu.
+- Cross-meeting identity için hazırlık tabloları eklendi:
+  - speaker_identities
+  - speaker_embeddings
+  - speaker_identity_suggestions
+- Detaylı plan SPEAKER_IDENTITY_PLAN.md dosyasına yazıldı.
+
+
+12. Speaker Identity Model Denemeleri
+-------------------------------------
+
+Amaç:
+- Aynı kişinin farklı toplantılarda farklı SPEAKER_00 / SPEAKER_01 etiketi alması problemini azaltmak.
+- Kullanıcıdan her toplantıda manuel isim girmesini istemeden, sistemin önceki ses profillerine göre öneri yapmasını sağlamak.
+
+Denenen / değerlendirilen modeller:
+
+Deneme 1:
+- Model: speechbrain/spkrec-ecapa-voxceleb
+- Tür: ECAPA-TDNN speaker recognition modeli
+- Beklenen avantaj:
+  - Speaker verification için güçlü ve yaygın bir model.
+  - Cross-meeting speaker identity için teknik olarak uygun.
+- Sonuç:
+  - Bu local ortamda SpeechBrain 1.1.0 + Torch 2.3.0 kombinasyonu `torch.amp.custom_fwd` uyumsuzluğuna takıldı.
+  - Pyannote ile ortak bağımlılıklar olduğu için Torch/SpeechBrain sürümünü agresif değiştirmek riskli bulundu.
+- Karar:
+  - Şimdilik varsayılan yapılmadı.
+  - İleride ayrı environment veya Docker image içinde tekrar denenebilir.
+
+Deneme 2:
+- Model: pyannote/embedding
+- Tür: Pyannote speaker embedding modeli
+- Beklenen avantaj:
+  - Zaten diarization tarafında pyannote kullanıldığı için mimari olarak temiz bir seçenek.
+- Sonuç:
+  - Hugging Face gated model erişimine takıldı.
+  - Mevcut token ile model indirilemedi.
+- Karar:
+  - Kullanıcı model koşullarını kabul edip token yetkisini tamamladığında tekrar denenebilir.
+  - Şimdilik varsayılan yapılmadı.
+
+Deneme 3:
+- Model: resemblyzer
+- Tür: VoiceEncoder tabanlı speaker embedding
+- Sonuç:
+  - Local CPU üzerinde başarıyla çalıştı.
+  - 1059856 örnek toplantısında SPEAKER_00 ve SPEAKER_01 için 256 boyutlu embedding üretildi.
+  - Embedding'ler SQLite içindeki speaker_embeddings tablosuna kaydedildi.
+  - Henüz isimlendirilmiş önceki speaker profili olmadığı için identity suggestion üretmedi.
+- Karar:
+  - Mevcut local prototip için varsayılan speaker identity modeli olarak seçildi.
+  - requirements.txt içine `resemblyzer==0.1.4` eklendi.
+
+Güncel kullanım:
+- Komut:
+  .\venv\Scripts\python.exe -B speaker_identity.py 1059856 --model resemblyzer
+
+Güncel teknik karar:
+- Speaker diarization hâlâ toplantı içi konuşmacı ayrımı yapar.
+- Speaker identity katmanı toplantılar arası aynı kişiyi tahmin etmek için ayrı bir modül olarak kalır.
+- Sistem kullanıcıya zorunlu isim sormaz; geçmişte isimlendirilmiş bir ses profili varsa otomatik öneri üretir.
+
+
+13. Speaker Identity API/UI Entegrasyonu
+----------------------------------------
+
+Eklenenler:
+- Analiz sonrası speaker identity işlemi otomatik tetiklenir.
+- Mevcut rapor için manuel yeniden işlem endpointi eklendi:
+  POST /api/reports/{meeting_id}/speaker-identity/process
+- Öneriyi kabul etme endpointi eklendi:
+  POST /api/reports/{meeting_id}/speaker-identity/suggestions/{suggestion_id}/accept
+- UI'a "Konuşmacı Kimlik Önerileri" bölümü eklendi.
+- UI'dan "Kimlik önerilerini güncelle" butonu ile embedding karşılaştırması çalıştırılabilir.
+- UI'dan öneri kabul edilirse konuşmacı alias'ı otomatik güncellenir.
+
+Veritabanı düzeltmesi:
+- save_report_to_db artık meeting kaydını komple silip yeniden oluşturmuyor.
+- Bunun yerine meeting upsert yapıyor ve sadece segments / todos / topics tablolarını yeniliyor.
+- Böylece speaker_aliases, speaker_embeddings ve speaker_identity_suggestions kayıtları korunuyor.
+
+Test:
+- FastAPI yeni kodla başlatıldı.
+- Health endpoint çalıştı.
+- 1059856 raporu için speaker identity process endpointi çalıştı.
+- Resemblyzer ile SPEAKER_00 ve SPEAKER_01 için 256 boyutlu embedding üretildi.
+- Henüz gerçek isimlendirilmiş geçmiş profil olmadığı için öneri listesi boş döndü; bu beklenen davranış.
+
+Sonraki adım:
+- Elasticsearch'i Docker üzerinden gerçek arama katmanı olarak çalıştırmak.
+- Analiz sonrası otomatik indexleme durumunu UI'da daha görünür yapmak.
+- Meeting / speaker / todo / tarih filtrelerini güçlendirmek.
+
+
+14. Elasticsearch Filtreleri ve Docker Durumu
+---------------------------------------------
+
+Eklenenler:
+- Segment index dokümanlarına şu alanlar eklendi:
+  - has_todo
+  - todo_ids
+  - todo_statuses
+  - todo_priorities
+  - indexed_at
+- Report index dokümanlarına şu alanlar eklendi:
+  - todo_count
+  - todo_statuses
+  - indexed_at
+- Elasticsearch mapping güncellemesi eklendi:
+  - Index zaten varsa put_mapping ile yeni alanlar eklenir.
+- /api/search endpointi genişletildi:
+  - meeting_id
+  - speaker
+  - todo_status
+  - date_from
+  - date_to
+- Local fallback memory de aynı filtreleri destekleyecek hale getirildi.
+- UI arama paneline todo durumu ve tarih aralığı filtreleri eklendi.
+
+Test:
+- Python syntax kontrolü başarılı.
+- Local index yeniden oluşturuldu.
+- Local arama şu filtrelerle test edildi:
+  - q=talebinizi
+  - meeting_id=1059856
+  - speaker=SPEAKER_00
+  - todo_status=open
+- Sonuçta sadece open todo ile ilişkili SPEAKER_00 segmentleri döndü.
+
+Docker / Elasticsearch durumu:
+- docker compose komutu denendi:
+  docker compose -f docker-compose.elasticsearch.yml up -d
+- Docker Desktop/Linux engine çalışmadığı için container başlatılamadı.
+- Hata özeti:
+  dockerDesktopLinuxEngine pipe bulunamadı.
+- Kullanıcının yapması gereken:
+  Docker Desktop'ı açıp engine hazır olduktan sonra aynı komutu tekrar çalıştırmak.
+
+Karar:
+- Kod tarafında Elasticsearch entegrasyonu hazır.
+- Gerçek Elastic test için tek eksik Docker engine'in çalışır durumda olması.
+
+
+15. Dashboard Kullanılabilirlik İyileştirmeleri
+-----------------------------------------------
+
+Eklenenler:
+- Speaker alias varsa dashboard genelinde gerçek isim gösterilir:
+  - konuşmacı dağılımı
+  - etkileşim grafiği
+  - dominant konuşmacı
+  - to-do owner alanı
+  - transcript dökümü
+- Rapor detay ekranına "Döküm" bölümü eklendi.
+- Her transcript satırında konuşmacı, başlangıç/bitiş zamanı ve metin birlikte gösterilir.
+- Arama sonuçlarında varsa todo status ve indexed_at metadata'sı gösterilir.
+
+Test:
+- static/app.js için node --check başarılı.
+- /api/reports/1059856 endpointi çalıştı.
+
+Karar:
+- UI hâlâ hafif ve test odaklı kalıyor.
+- Ancak dashboard artık demo sırasında konuşmacı kimliği, görevler, grafikler ve döküm arasında daha tutarlı bir ürün deneyimi veriyor.
+
+
+16. Elasticsearch Gerçek Container Testi ve UI Tema Güncellemesi
+----------------------------------------------------------------
+
+Elasticsearch:
+- Docker Desktop açıldıktan sonra container başarıyla başlatıldı.
+- API health endpointi Elastic durumunu `ok` döndürdü.
+- Elasticsearch 8.13.4 container doğrudan http://127.0.0.1:9200 üzerinden cevap verdi.
+- /api/index/elastic çalıştırıldı.
+- Sonuç:
+  - 1 report indexlendi.
+  - 29 segment indexlendi.
+- Elastic arama gerçek container üzerinde test edildi:
+  - q=talebinizi
+  - meeting_id=1059856
+  - speaker=SPEAKER_00
+  - todo_status=open
+- Sonuçta ilgili open todo segmentleri Elastic üzerinden döndü.
+
+UI:
+- Arama backend varsayılanı Elastic yapıldı.
+- UI dili daha ürün odaklı hale getirildi:
+  - Vox Insights
+  - Record or Upload
+  - Cross-Meeting Search
+  - Recent Reports
+  - Analysis View
+  - Real-Time Suggestions
+- Tema koyu dashboard görünümüne taşındı.
+- Paneller, metrik kartları, grafik alanları, transcript ve todo kartları demo sunumuna daha yakın görünecek şekilde güncellendi.
+
+Test:
+- static/app.js için node --check başarılı.
+- /api/search Elastic backend ile başarılı.
+- /api/reports endpointi başarılı.
+
+
+17. Dashboard Layout Yeniden Tasarımı
+-------------------------------------
+
+Gerekçe:
+- Önceki UI sadece koyu tema uygulanmış eski form düzeni gibi görünüyordu.
+- Kullanıcı dashboard'un ürün/demo seviyesine yaklaşmasını istedi.
+
+Yapılanlar:
+- HTML iskeleti yeniden düzenlendi.
+- Sol navigation rail eklendi.
+- Ana workspace yapısı eklendi.
+- Layout artık şu alanlardan oluşuyor:
+  - Record or Upload
+  - Cross-Meeting Search
+  - Recent Reports
+  - Analysis View
+  - Real-Time Suggestions
+- CSS dosyası baştan yazıldı.
+- Eski alt alta panel görünümü yerine dashboard grid yapısı kuruldu.
+- Recent Reports sol kolon davranışına alındı.
+- Analysis View sağ ana çalışma alanı haline getirildi.
+- Real-Time Suggestions sol alt panel haline getirildi.
+- Mobil kırılımlar yeniden tanımlandı.
+
+Test:
+- static/app.js için node --check başarılı.
+- API health endpointi başarılı.
+- UI root endpointi 200 döndü.
+- Elasticsearch durumu halen ok.
+
+
+18. Kullanıcı Odaklı Basit UI Kararı
+------------------------------------
+
+Geri bildirim:
+- Dashboard hâlâ fazla karmaşık görünüyordu.
+- Son kullanıcı için ana ihtiyaç "ses yükle ve çıktıyı gör" akışı.
+- Search, Elastic index, real-time demo gibi teknik araçlar ilk ekranda görünmemeli.
+
+Yapılanlar:
+- Sol navigation rail kaldırıldı.
+- Ana ekran sadeleştirildi.
+- İlk ekranda sadece şu ana bölümler kaldı:
+  - Toplantı Analizi
+  - Çıktı
+  - Önceki Analizler
+- Toplantılar arası arama, index butonları ve real-time demo "Gelişmiş araçlar" altında kapalı hale getirildi.
+- CSS yeniden sadeleştirildi.
+- Kullanıcı akışı şu hale getirildi:
+  1. Ses dosyası seç.
+  2. Analiz Et.
+  3. Özet, to-do, konuşmacı analizi ve dökümü aynı çıktı alanında gör.
+
+Test:
+- static/app.js için node --check başarılı.
+- UI root endpointi 200 döndü.
+- API health endpointi başarılı.
+- Elasticsearch durumu ok.
+
+
+20. Mobil Çıktı Akışı, Loading ve Export
+----------------------------------------
+
+Yapılanlar:
+- Analiz sırasında kullanıcıya düz metin yerine aşamalı loading kartı gösteriliyor:
+  1. Ses dosyası hazırlanıyor
+  2. Konuşmacılar ayrıştırılıyor
+  3. Metin dökümü çıkarılıyor
+  4. Özet ve to-do list oluşturuluyor
+  5. Rapor kaydediliyor
+- Rapor çıktı sırası kullanıcı odaklı hale getirildi:
+  - Toplantı Özeti
+  - To-Do List
+  - Yönetici Özeti
+  - Metrikler
+  - Konuşmacılar ve Kimlik Önerileri
+  - Grafikler ve Konu Zaman Çizelgesi
+  - Döküm
+- Detaylı bölümler `details` içinde açılır/kapanır hale getirildi.
+- Export endpointi eklendi:
+  - GET /api/reports/{meeting_id}/export/json
+  - GET /api/reports/{meeting_id}/export/md
+- UI'da rapor açıldığında Markdown ve JSON indirme bağlantıları gösteriliyor.
+
+Test:
+- api_app.py syntax kontrolü başarılı.
+- static/app.js syntax kontrolü başarılı.
+- FastAPI yeni kodla yeniden başlatıldı.
+- /api/reports/1059856/export/json 200 döndü.
+- /api/reports/1059856/export/md 200 döndü.
+- UI root endpointi 200 döndü.
+- Elasticsearch durumu ok.
+
+
+21. Çıktı Kalitesi ve Rapor Davranışı
+-------------------------------------
+
+Amaç:
+- To-do list kullanıcıya ham transkript gibi değil, görev cümlesi gibi görünmeli.
+- Analiz sonrası rapor listesi manuel yenileme gerektirmemeli.
+
+Yapılanlar:
+- Backend tarafında görev cümlesi normalizasyonu eklendi.
+- Örnek dönüşümler:
+  - "Ben şikayet talebinizi oluşturdum" -> "Şikayet kaydı oluşturuldu."
+  - "Talebinizi oluşturuyorum" -> "Talep kaydı oluşturulacak."
+  - "müdahale sağlanacak" -> "İlgili ekip müdahale sağlayacak."
+  - "müdahale talep" -> "Müdahale talebi ilgili ekibe iletilecek."
+- Frontend tarafında eski raporlar da gösterilirken aynı görev temizleme uygulanır.
+- Markdown export her istekte güncel render ile yeniden oluşturulur.
+- Analiz tamamlanınca rapor listesi otomatik yenilenir.
+- Açılan rapor listede active state ile işaretlenir.
+- Analiz sırasında "Analiz Et" butonu disable olur ve işlem bitince geri açılır.
+
+Test:
+- Backend task normalizasyonu örnek cümlelerle test edildi.
+- api_app.py ve meeting_nlp.py syntax kontrolü başarılı.
+- static/app.js syntax kontrolü başarılı.
+- FastAPI yeniden başlatıldı.
+- Markdown export 200 döndü.
+- outputs/1059856_report.md içinde temiz görev cümleleri doğrulandı.
+- UI root endpointi 200 döndü.
+
+
+22. Ana Akış UX İyileştirmeleri
+-------------------------------
+
+Amaç:
+- Kullanıcı sayfayı açtığında boş ekranla karşılaşmamalı.
+- Dosya yükleme daha anlaşılır ve mobilde daha rahat olmalı.
+
+Yapılanlar:
+- Standart dosya input'u yerine kullanıcı dostu dropzone görünümü eklendi.
+- Kullanıcı ses dosyasını seçebilir veya sürükleyip bırakabilir.
+- Seçilen dosya adı upload alanında gösterilir.
+- Ses dışı dosya drag-drop ile bırakılırsa kullanıcıya hata gösterilir.
+- Sayfa açıldığında mevcut en son rapor otomatik yüklenir.
+- Rapor listesi render edildikten sonra açık rapor active state ile işaretlenir.
+
+Test:
+- static/app.js syntax kontrolü başarılı.
+- UI root endpointi 200 döndü.
+- API health endpointi başarılı.
+- /api/reports endpointi başarılı.
+- Elasticsearch durumu ok.
+
+
+23. Test Dataset Hazırlık Planı
+-------------------------------
+
+Amaç:
+- Tek örnek dosya üzerinden ilerlemek yerine, farklı gerçekçi senaryolarla kalite testi yapmak.
+
+Eklenen dokümanlar:
+- DATASET_PREPARATION.md
+  - Türkçe ses kaynağı seçenekleri
+  - test senaryoları
+  - klasör yapısı
+  - kabul kriterleri
+- MODEL_EVALUATION.md
+  - değerlendirme ölçeği
+  - test kayıt şablonu
+  - mevcut 1059856 baseline değerlendirmesi
+
+Eklenen test klasörleri:
+- dataset/test_audio/two_speaker_clean
+- dataset/test_audio/multi_speaker_meeting
+- dataset/test_audio/noisy_phone_call
+
+Veri kaynağı kararı:
+- İlk tercih izinli kendi mini test kayıtlarımız.
+- Ek ASR sanity check için Mozilla Common Voice Turkish değerlendirilecek.
+- Doğal konuşma için ODTÜ Sözlü Türkçe Derlemi / OpenVoiceTR gibi kaynaklar koşullarına göre incelenecek.
+- Ticari call center datasetleri sadece lisans uygunsa kullanılacak.
+
+Sonraki adım:
+- Her klasöre en az 1 kısa ses dosyası koy.
+- Pipeline ile analiz et.
+- Sonuçları MODEL_EVALUATION.md içine puanla.
+- Gözlenen hatalara göre model/rule iyileştirmeleri yap.
+
+
+24. Dataset Otomasyonu ve İlk Harici Test
+-----------------------------------------
+
+Amaç:
+- Common Voice ve local-only YouTube/panel kesitlerini kontrolsüz şekilde projeye
+  karıştırmadan test verisi haline getirmek.
+
+Eklenenler:
+- prepare_common_voice_subset.py
+  - Common Voice Turkish 25.0 validated.tsv içinden 12 kısa clip seçer.
+  - dataset/test_audio/common_voice_samples altında manifest üretir.
+  - dataset/test_audio/common_voice_synthetic altında 16 kHz mono WAV sentetik
+    geçiş testi üretir.
+- prepare_youtube_local_samples.py
+  - Verilen YouTube linkleri için metadata ve local-only kaynak notu üretir.
+  - 00:02:00-00:05:00 arası kısa WAV kesiti indirmeyi dener.
+- dataset/local_external/README.md
+  - Harici medya dosyalarının sadece lokal test için kullanılacağını açıklar.
+- .gitignore
+  - raw dataset, local external medya ve üretilen test sesleri ignore edildi.
+
+Üretilen dosyalar:
+- dataset/test_audio/common_voice_samples/manifest.tsv
+- dataset/test_audio/common_voice_synthetic/cv_synthetic_3speaker_mix.wav
+- dataset/local_external/youtube/sources.tsv
+- dataset/local_external/youtube/jwHi-sK92Z4.wav
+
+İlk kalite sonucu:
+- jwHi-sK92Z4 00:02:00-00:05:00 kesiti uygun çıkmadı.
+- Transcription anlamsızlaştı, diarization `Bilinmeyen` kaldı.
+- Bu sonuç MODEL_EVALUATION.md içine TEST-002 olarak eklendi.
+
+Çıkarım:
+- YouTube/panel kaynaklarında rastgele ilk dakikalar doğru test verisi değildir.
+- Konuşma içeren aralıklar manuel seçilmeli veya VAD ile otomatik bulunmalı.
+- Gerçek değerlendirme için kendi izinli kayıtlarımız ve konuşma ağırlıklı
+  public panel kesitleri daha doğru olacak.
+
+
+25. Audio Preprocessing Katmanı
+-------------------------------
+
+Amaç:
+- Kullanıcıdan gelen ses/video kaydının formatını ve kalitesini analizden önce
+  standart hale getirmek.
+- Kullanıcıdan "şu dakikayı seç" istemeden konuşma yoğunluğu yüksek aralığı
+  otomatik bulmak.
+
+Eklenenler:
+- audio_preprocessor.py
+  - Gelen sesi ffmpeg ile 16 kHz mono WAV formatına çevirir.
+  - highpass, lowpass, afftdn ve dynaudnorm filtreleri uygular.
+  - RMS tabanlı konuşma yoğunluğu analizi yapar.
+  - Uzun kayıtlarda konuşma ağırlıklı analiz penceresi seçer.
+  - Preprocess metadata dosyası üretir.
+- meeting_pipeline.py
+  - Preprocess artık varsayılan olarak pipeline içinde çalışır.
+  - Diarization ve Whisper temizlenmiş/kırpılmış WAV üzerinde çalışır.
+  - Segment zamanları orijinal kayıttaki offset'e göre geri taşınır.
+- api_app.py ve poc.py
+  - Rapor içine preprocessing metadata eklenir.
+- meeting_nlp.py
+  - Markdown raporda analiz dosyası, analiz aralığı ve konuşma yoğunluğu görünür.
+
+Test:
+- jwHi-sK92Z4.wav üzerinde preprocess çalıştı.
+- Çıktılar:
+  - preprocessed_audio/jwHi-sK92Z4_normalized.wav
+  - preprocessed_audio/jwHi-sK92Z4_analysis.wav
+  - preprocessed_audio/jwHi-sK92Z4_preprocess.json
+- 180 saniyelik kayıtta 60 saniyelik konuşma ağırlıklı pencere seçildi.
+- Örnek sonuç: analysis_start=66s, speech_ratio=0.583.
+
+Sonraki adım:
+- Bu preprocess katmanından sonra 1-2 farklı konuşma kaydı tekrar analiz
+  edilerek transcription ve diarization kalitesi karşılaştırılacak.
+
+
+26. Transcription Kalite Kapısı
+-------------------------------
+
+Amaç:
+- Preprocess sonrası bile müzik/gürültü/intro gibi bölümlerde Whisper'ın
+  anlamsız metin üretmesini rapora taşımamak.
+
+Eklenenler:
+- meeting_pipeline.py içinde filter_transcription_segments fonksiyonu.
+- Filtre kriterleri:
+  - no_speech_prob yüksekse segment atılır.
+  - avg_logprob düşükse segment atılır.
+  - Türkçe/Latin dışı script karakterleri yoğun veya mevcutsa segment atılır.
+  - Çok kısa ve anlamsız segmentler atılır.
+
+Neden önemli:
+- Kullanıcı rastgele video/ses yüklediğinde sistem boş veya gürültülü bölümü
+  "anlamlı toplantı" gibi raporlamamalı.
+- Kötü kaynakta yanlış özet/to-do üretmek yerine düşük güvenli segmentleri
+  elemek daha güvenilir ürün davranışıdır.
+
+Test:
+- Örnek segmentlerle kalite filtresi doğrulandı.
+- `ve知道 midelerini` gibi karma script halüsinasyonu elendi.
+- `Belediyesi ve toplantı başladı` gibi Türkçe/Latin uyumlu segment korundu.
+
+
+27. CV ve Podcast Kesiti Testleri
+---------------------------------
+
+Amaç:
+- Preprocess sonrası gerçek konuşma yoğunluğu olan farklı kaynaklarda pipeline'ı
+  test etmek.
+
+Test edilenler:
+- Common Voice sentetik çok konuşmacılı mix:
+  - dataset/test_audio/common_voice_synthetic/cv_synthetic_3speaker_mix.wav
+  - 3 konuşmacı ayrıldı.
+  - Transcription kabul edilebilir seviyede.
+  - Toplantı olmadığı için özet/to-do ana metrik olarak alınmadı.
+- S.O.B.A Podcast #2 local-only YouTube kesiti:
+  - dataset/local_external/youtube/z0vnPbSTdE_10m13m.wav
+  - Konuşma yoğunluğu: %92.2
+  - Whisper small ile CPU testinde anlamlı transcript üretildi.
+  - 3 konuşmacı ayrıldı.
+  - Interaction network hızlı geçişleri yakaladı.
+
+Çıktılar:
+- outputs/cv_synthetic_3speaker_mix_analysis.json
+- outputs/cv_synthetic_3speaker_mix_report.md
+- outputs/z0vnPbSTdE_10m13m_analysis.json
+- outputs/z0vnPbSTdE_10m13m_report.md
+
+Teknik karar:
+- Test/döngü hızı için WHISPER_MODEL_NAME env değişkeni eklendi.
+- CPU üzerinde hızlı denemelerde `small`, daha iyi kalite denemelerinde
+  `medium` kullanılacak.
+- Preprocess tüm lokal ses dosyasını tarayıp, dosya uzunsa konuşma yoğunluğu
+  yüksek 3 dakikalık pencereyi seçmeye devam edecek.
+
+Ürün çıkarımı:
+- Podcast çok konuşmacı ve interaction graph testi için iyi.
+- To-do/karar/özet değerlendirmesi için görev içeren gerçek toplantı veya
+  müşteri görüşmesi kaydı gerekiyor.
+
+
+19. Mobil Kullanılabilirlik İyileştirmeleri
+-------------------------------------------
+
+Amaç:
+- Mobilde de ana akış "ses yükle ve sonucu gör" olarak kalmalı.
+- Teknik detaylar ve ağır grafikler ilk bakışta kullanıcıyı yormamalı.
+
+Yapılanlar:
+- 820px ve 520px altı için mobil kırılımlar güçlendirildi.
+- Mobilde topbar sticky hale getirildi.
+- Dokunmatik hedefler büyütüldü:
+  - input
+  - select
+  - button
+- Upload, search, realtime ve rapor kartları tek kolon haline getirildi.
+- Metrik kartları mobilde yatay kaydırılabilir hale getirildi.
+- Grafik yüksekliği mobilde küçültüldü.
+- Gelişmiş araçlar mobilde de kapalı details paneli olarak kalıyor.
+- Analiz çıktısı mobilde yeniden sıralandı:
+  1. Toplantı Özeti
+  2. To-Do List
+  3. Yönetici Özeti
+  4. Metrikler
+  5. Konuşmacılar ve kimlik önerileri
+  6. Grafikler
+  7. Döküm
+- Konuşmacı detayları, grafikler ve döküm açılır bölümlere taşındı.
+
+Test:
+- static/app.js için node --check başarılı.
+- UI root endpointi 200 döndü.
+- API health endpointi başarılı.
+- Elasticsearch durumu ok.

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meeting Analyst</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="workspace">
+      <header class="topbar">
+        <div>
+          <h1>Vox Insights</h1>
+          <p>Ses dosyanı yükle, toplantı özetini ve görevleri al.</p>
+        </div>
+        <div class="status" id="health">Checking...</div>
+      </header>
+
+      <main class="layout">
+        <section class="panel upload-panel">
+          <div class="panel-head">
+            <h2>Toplantı Analizi</h2>
+            <span>MP3, WAV veya M4A</span>
+          </div>
+          <form id="uploadForm" class="upload">
+            <label class="dropzone" id="dropzone" for="audioFile">
+              <input id="audioFile" type="file" accept="audio/*" />
+              <strong>Ses dosyasını seç veya buraya sürükle</strong>
+              <span id="fileName">Henüz dosya seçilmedi</span>
+            </label>
+            <button type="submit">Analiz Et</button>
+          </form>
+          <div class="note">Çıktıda özet, to-do list, konuşmacı analizi ve döküm oluşur.</div>
+        </section>
+
+        <section class="panel analysis-panel">
+          <div class="panel-head">
+            <h2>Çıktı</h2>
+            <span id="summaryMeta">Rapor bekleniyor</span>
+          </div>
+          <div id="result" class="result empty">Ses dosyası yüklediğinde analiz sonucu burada görünecek.</div>
+        </section>
+
+        <section class="panel reports-panel">
+          <div class="panel-head">
+            <h2>Önceki Analizler</h2>
+            <span>Tekrar aç</span>
+          </div>
+          <div id="reportsList" class="reports-list"></div>
+        </section>
+
+        <details class="advanced-panel">
+          <summary>Gelişmiş araçlar</summary>
+          <div class="advanced-grid">
+            <section class="panel search-panel">
+              <div class="panel-head">
+                <h2>Toplantılar Arası Arama</h2>
+                <span>Elastic / Local</span>
+              </div>
+              <div class="search-row">
+                <input id="searchInput" placeholder="Örn: koku şikayeti neydi?" />
+                <input id="meetingFilter" placeholder="Meeting ID" />
+                <input id="speakerFilter" placeholder="Speaker" />
+                <select id="todoStatusFilter">
+                  <option value="">Todo durumu</option>
+                  <option value="open">open</option>
+                  <option value="done">done</option>
+                  <option value="ignored">ignored</option>
+                </select>
+                <input id="dateFromFilter" type="date" />
+                <input id="dateToFilter" type="date" />
+                <select id="backend">
+                  <option value="elastic">Elastic</option>
+                  <option value="local">Local</option>
+                </select>
+                <button id="searchBtn">Ara</button>
+              </div>
+              <div class="button-row">
+                <button id="localIndexBtn" class="secondary">Local Index</button>
+                <button id="elasticIndexBtn" class="secondary">Elastic Index</button>
+              </div>
+            </section>
+
+            <section class="panel realtime-panel">
+              <div class="panel-head">
+                <h2>Real-Time Demo</h2>
+                <span>Test segmenti</span>
+              </div>
+              <div class="realtime-grid">
+                <input id="rtMeeting" value="live-ui-demo" />
+                <input id="rtSpeaker" value="SPEAKER_00" />
+                <input id="rtText" value="Ali yarın raporu gönderecek." />
+                <button id="rtSendBtn">Segment Gönder</button>
+              </div>
+              <div id="rtEvents" class="result compact"></div>
+            </section>
+          </div>
+        </details>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

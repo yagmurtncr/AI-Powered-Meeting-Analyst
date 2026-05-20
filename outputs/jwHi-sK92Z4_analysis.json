@@ -1,0 +1,558 @@
+{
+  "audio_path": "dataset\\local_external\\youtube\\jwHi-sK92Z4.wav",
+  "keywords": [
+    "know",
+    "sebebi",
+    "midelerini",
+    "rocking",
+    "ionsu",
+    "emeğe",
+    "cannonsuse",
+    "amen",
+    "better",
+    "than",
+    "strng",
+    "dobrze"
+  ],
+  "executive_summary": [
+    {
+      "time": "00:00",
+      "speaker": "Bilinmeyen",
+      "text": "ve知道 midelerini ve ne jot"
+    },
+    {
+      "time": "00:27",
+      "speaker": "Bilinmeyen",
+      "text": "B ionsu أن emeğe s cannonsuse"
+    },
+    {
+      "time": "00:40",
+      "speaker": "Bilinmeyen",
+      "text": "better than you"
+    },
+    {
+      "time": "02:16",
+      "speaker": "Bilinmeyen",
+      "text": "Bu sebebi adını kurum lütfen."
+    },
+    {
+      "time": "02:18",
+      "speaker": "Bilinmeyen",
+      "text": "Bu sebebi adınıendy Beni ne yapayım��?"
+    }
+  ],
+  "model_summary": null,
+  "model_summary_status": "not_generated",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "Bilinmeyen": "🔴 Negatif (0.59)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "00:00",
+      "end": "00:40",
+      "title": "Midelerini / Rocking",
+      "keywords": [
+        "midelerini",
+        "rocking",
+        "ionsu",
+        "emeğe",
+        "cannonsuse"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "00:40",
+      "end": "00:53",
+      "title": "Better / Than",
+      "keywords": [
+        "better",
+        "than",
+        "know",
+        "strng"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "01:03",
+      "end": "01:34",
+      "title": "Know / Dobrze",
+      "keywords": [
+        "know",
+        "dobrze",
+        "safety",
+        "weeken"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "01:34",
+      "end": "01:43",
+      "title": "Paras / Expendemez",
+      "keywords": [
+        "paras",
+        "expendemez",
+        "deremem",
+        "yalan",
+        "renee"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "01:43",
+      "end": "02:01",
+      "title": "Returns / Carreterdeki",
+      "keywords": [
+        "returns",
+        "carreterdeki",
+        "angaçlar",
+        "provides",
+        "niçin"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "02:01",
+      "end": "02:16",
+      "title": "Lmet / Iesti",
+      "keywords": [
+        "lmet",
+        "iesti",
+        "conspiracy",
+        "nedir",
+        "olarak"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "02:16",
+      "end": "02:24",
+      "title": "Sebebi / Adını",
+      "keywords": [
+        "sebebi",
+        "adını",
+        "kurum",
+        "lütfen",
+        "adınıendy"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "02:24",
+      "end": "02:33",
+      "title": "Nsanları / Ittin",
+      "keywords": [
+        "nsanları",
+        "ittin",
+        "yazı",
+        "etpowers",
+        "politik"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "02:33",
+      "end": "02:42",
+      "title": "Andon / Wykonano",
+      "keywords": [
+        "andon",
+        "wykonano",
+        "yolları",
+        "videolar",
+        "sabes"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "02:42",
+      "end": "02:51",
+      "title": "Nefretledik / Seminar",
+      "keywords": [
+        "nefretledik",
+        "seminar",
+        "dolayı"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    },
+    {
+      "start": "02:51",
+      "end": "02:57",
+      "title": "Tamamen / Sonraki",
+      "keywords": [
+        "tamamen",
+        "sonraki",
+        "videoda",
+        "görüşürüz"
+      ],
+      "speakers": [
+        "Bilinmeyen"
+      ]
+    }
+  ],
+  "action_items": [],
+  "todo_list": [],
+  "interaction_network": {
+    "nodes": {
+      "Bilinmeyen": {
+        "talk_time_seconds": 148.02,
+        "turn_count": 44,
+        "positive": 0,
+        "negative": 44
+      }
+    },
+    "edges": [],
+    "speaker_count": 1,
+    "dominant_speaker": "Bilinmeyen",
+    "mermaid": "graph LR"
+  },
+  "meeting_health": {
+    "duration_seconds": 148.02,
+    "speaker_count": 1,
+    "speaker_share_percent": {
+      "Bilinmeyen": 100.0
+    },
+    "sentiment_counts": {
+      "negative": 1
+    },
+    "fast_turn_changes": 0,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 25
+  },
+  "transcript": [
+    {
+      "start": 0.0,
+      "end": 8.1,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "ve知道 midelerini ve ne jot"
+    },
+    {
+      "start": 8.16,
+      "end": 27.32,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "rocking"
+    },
+    {
+      "start": 27.32,
+      "end": 36.54,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "B ionsu أن emeğe s cannonsuse"
+    },
+    {
+      "start": 36.54,
+      "end": 40.46,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "amen"
+    },
+    {
+      "start": 40.46,
+      "end": 40.84,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "better than you"
+    },
+    {
+      "start": 43.3,
+      "end": 43.74,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "I know"
+    },
+    {
+      "start": 50.94,
+      "end": 51.62,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Bu"
+    },
+    {
+      "start": 53.18,
+      "end": 53.98,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Strng"
+    },
+    {
+      "start": 63.98,
+      "end": 64.7,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "the"
+    },
+    {
+      "start": 67.1,
+      "end": 67.38,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "know"
+    },
+    {
+      "start": 70.46,
+      "end": 71.4,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "mi?"
+    },
+    {
+      "start": 71.64,
+      "end": 94.88,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "3 vo, 3ida, ki t dobrze Safety Weeken'i"
+    },
+    {
+      "start": 94.88,
+      "end": 97.64,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "parasît 지금 baş expendemez,"
+    },
+    {
+      "start": 97.64,
+      "end": 98.64,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Deremem."
+    },
+    {
+      "start": 99.04,
+      "end": 100.0,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "O yalan Renee Newin'in"
+    },
+    {
+      "start": 100.2,
+      "end": 103.12,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "anarşisi Adnan Dayın Pearjam'ın"
+    },
+    {
+      "start": 103.56,
+      "end": 105.14,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "returns da"
+    },
+    {
+      "start": 105.64,
+      "end": 114.68,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "carreterdeki"
+    },
+    {
+      "start": 114.84,
+      "end": 119.76,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "angaçlar provides"
+    },
+    {
+      "start": 119.92,
+      "end": 121.12,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "niçin"
+    },
+    {
+      "start": 121.12,
+      "end": 123.4,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Ve kim âlmet sorшаяiesti?"
+    },
+    {
+      "start": 123.4,
+      "end": 131.02,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "conspiracy�� nedir, olarak settlediencedim."
+    },
+    {
+      "start": 131.02,
+      "end": 134.86,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "O сек synd Qatarauthor Yakut'a vurduaticam."
+    },
+    {
+      "start": 134.86,
+      "end": 136.2,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "KARANVAwiązur ince kanca."
+    },
+    {
+      "start": 136.2,
+      "end": 138.16,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Bu sebebi adını kurum lütfen."
+    },
+    {
+      "start": 138.16,
+      "end": 139.96,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Bu sebebi adınıendy Beni ne yapayım��?"
+    },
+    {
+      "start": 140.2,
+      "end": 142.4,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "task."
+    },
+    {
+      "start": 142.4,
+      "end": 144.04,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "live."
+    },
+    {
+      "start": 144.04,
+      "end": 146.32,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "O120"
+    },
+    {
+      "start": 146.32,
+      "end": 147.44,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "İnsanları έχittin."
+    },
+    {
+      "start": 147.44,
+      "end": 151.54,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "alt yazı şu녀 etpowers,"
+    },
+    {
+      "start": 151.64,
+      "end": 153.6,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "politik 가지고 ve"
+    },
+    {
+      "start": 153.64,
+      "end": 158.04,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "andon için"
+    },
+    {
+      "start": 158.12,
+      "end": 159.74,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "wykonano' yolları"
+    },
+    {
+      "start": 159.74,
+      "end": 161.08,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "videolar sabes hisse"
+    },
+    {
+      "start": 161.08,
+      "end": 162.58,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "tat expensive"
+    },
+    {
+      "start": 162.58,
+      "end": 164.02,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "nefretledik"
+    },
+    {
+      "start": 164.02,
+      "end": 166.88,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "eأن"
+    },
+    {
+      "start": 166.9,
+      "end": 168.46,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Tun seminar"
+    },
+    {
+      "start": 168.46,
+      "end": 171.12,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "dolayı"
+    },
+    {
+      "start": 171.32,
+      "end": 172.42,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "tamamen"
+    },
+    {
+      "start": 172.44,
+      "end": 173.8,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "sen"
+    },
+    {
+      "start": 173.84,
+      "end": 175.62,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "tam"
+    },
+    {
+      "start": 175.62,
+      "end": 177.62,
+      "speaker": "Bilinmeyen",
+      "sentiment": "🔴 Negatif (0.59)",
+      "text": "Bir sonraki videoda görüşürüz."
+    }
+  ]
+}

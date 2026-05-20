@@ -1,0 +1,207 @@
+{
+  "audio_path": "dataset\\test_audio\\common_voice_synthetic\\cv_synthetic_3speaker_mix.wav",
+  "keywords": [
+    "büyük",
+    "hayvan",
+    "olduğunu",
+    "düşünüyor",
+    "orada",
+    "general",
+    "rütbesine",
+    "yükseldi",
+    "fakat",
+    "yandan",
+    "attığı",
+    "ilişki"
+  ],
+  "executive_summary": [
+    {
+      "time": "00:28",
+      "speaker": "SPEAKER_01",
+      "text": "büyük bir hayvan olduğunu düşünüyor orada."
+    },
+    {
+      "time": "00:32",
+      "speaker": "SPEAKER_01",
+      "text": "Tuğ general rütbesine yükseldi."
+    },
+    {
+      "time": "00:36",
+      "speaker": "SPEAKER_00",
+      "text": "Fakat öte yandan"
+    },
+    {
+      "time": "00:40",
+      "speaker": "SPEAKER_00",
+      "text": "ne kadar çok isteklisi soktuğumu fark ediyorum."
+    },
+    {
+      "time": "00:44",
+      "speaker": "SPEAKER_04",
+      "text": "Bahse girerim uzaklara gönderilen bir hediye."
+    }
+  ],
+  "model_summary": null,
+  "model_summary_status": "not_generated",
+  "model_summary_error": null,
+  "speaker_sentiments": {
+    "SPEAKER_00": "🔴 Negatif (0.68)",
+    "SPEAKER_01": "🔴 Negatif (0.97)",
+    "SPEAKER_04": "🟢 Pozitif (0.90)"
+  },
+  "decisions": [],
+  "topic_timeline": [
+    {
+      "start": "00:28",
+      "end": "00:40",
+      "title": "Büyük / Hayvan",
+      "keywords": [
+        "büyük",
+        "hayvan",
+        "olduğunu",
+        "düşünüyor",
+        "orada"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ]
+    },
+    {
+      "start": "00:40",
+      "end": "00:46",
+      "title": "Kadar / Isteklisi",
+      "keywords": [
+        "kadar",
+        "isteklisi",
+        "soktuğumu",
+        "fark",
+        "ediyorum"
+      ],
+      "speakers": [
+        "SPEAKER_00",
+        "SPEAKER_04"
+      ]
+    }
+  ],
+  "action_items": [],
+  "todo_list": [],
+  "interaction_network": {
+    "nodes": {
+      "SPEAKER_00": {
+        "talk_time_seconds": 6.0,
+        "turn_count": 3,
+        "positive": 0,
+        "negative": 3
+      },
+      "SPEAKER_01": {
+        "talk_time_seconds": 4.0,
+        "turn_count": 2,
+        "positive": 0,
+        "negative": 2
+      },
+      "SPEAKER_04": {
+        "talk_time_seconds": 2.0,
+        "turn_count": 1,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    "edges": [
+      {
+        "source": "SPEAKER_00",
+        "target": "SPEAKER_04",
+        "turn_transitions": 1,
+        "fast_transitions": 0
+      },
+      {
+        "source": "SPEAKER_01",
+        "target": "SPEAKER_00",
+        "turn_transitions": 1,
+        "fast_transitions": 0
+      }
+    ],
+    "speaker_count": 3,
+    "dominant_speaker": "SPEAKER_00",
+    "mermaid": "graph LR\n    SPEAKER_01 -->|1| SPEAKER_00\n    SPEAKER_00 -->|1| SPEAKER_04"
+  },
+  "meeting_health": {
+    "duration_seconds": 12.0,
+    "speaker_count": 3,
+    "speaker_share_percent": {
+      "SPEAKER_00": 50.0,
+      "SPEAKER_01": 33.3,
+      "SPEAKER_04": 16.7
+    },
+    "sentiment_counts": {
+      "negative": 2,
+      "positive": 1
+    },
+    "fast_turn_changes": 0,
+    "scoring_basis": {
+      "base": 70,
+      "positive_speaker_bonus_max": 20,
+      "negative_speaker_penalty_max": 30,
+      "fast_turn_penalty_max": 20,
+      "dominance_penalty_threshold_percent": 65
+    },
+    "health_score": 56
+  },
+  "transcript": [
+    {
+      "start": 28.0,
+      "end": 30.0,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.97)",
+      "text": "büyük bir hayvan olduğunu düşünüyor orada."
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "speaker": "SPEAKER_01",
+      "sentiment": "🔴 Negatif (0.97)",
+      "text": "Tuğ general rütbesine yükseldi."
+    },
+    {
+      "start": 36.0,
+      "end": 38.0,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.68)",
+      "text": "Fakat öte yandan"
+    },
+    {
+      "start": 38.0,
+      "end": 40.0,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.68)",
+      "text": "el attığı ilişki sağlayabilmek için kendim"
+    },
+    {
+      "start": 40.0,
+      "end": 42.0,
+      "speaker": "SPEAKER_00",
+      "sentiment": "🔴 Negatif (0.68)",
+      "text": "ne kadar çok isteklisi soktuğumu fark ediyorum."
+    },
+    {
+      "start": 44.0,
+      "end": 46.0,
+      "speaker": "SPEAKER_04",
+      "sentiment": "🟢 Pozitif (0.90)",
+      "text": "Bahse girerim uzaklara gönderilen bir hediye."
+    }
+  ],
+  "preprocessing": {
+    "original_path": "dataset\\test_audio\\common_voice_synthetic\\cv_synthetic_3speaker_mix.wav",
+    "normalized_path": "preprocessed_audio\\cv_synthetic_3speaker_mix_normalized.wav",
+    "analysis_path": "preprocessed_audio\\cv_synthetic_3speaker_mix_analysis.wav",
+    "original_duration": 47.382,
+    "analysis_start": 0.0,
+    "analysis_duration": 47.382,
+    "sample_rate": 16000,
+    "channels": 1,
+    "speech_ratio": 0.688,
+    "rms_threshold": 2700.307,
+    "filters": "highpass=f=80,lowpass=f=7600,afftdn=nf=-25,dynaudnorm=f=150:g=15"
+  }
+}

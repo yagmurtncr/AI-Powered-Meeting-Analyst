@@ -1,0 +1,619 @@
+{
+  "documents": [
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:00",
+      "speaker": "SPEAKER_00",
+      "text": "Arama. Arama. Arama. Arama.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "arama": 4
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:04",
+      "speaker": "SPEAKER_01",
+      "text": "Hayırlı akşamlar. Teşekkür ederim. Ya bu Yeşilvadi",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "hayırlı": 1,
+        "akşamlar": 1,
+        "teşekkür": 1,
+        "ederim": 1,
+        "yeşilvadi": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:09",
+      "speaker": "SPEAKER_01",
+      "text": "Barenk Mahallesi'nin karşı tarafında arıtma tesisi var.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "barenk": 1,
+        "mahallesi": 1,
+        "nin": 1,
+        "karşı": 1,
+        "tarafında": 1,
+        "arıtma": 1,
+        "tesisi": 1,
+        "var": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:12",
+      "speaker": "SPEAKER_01",
+      "text": "Ya buradan aşırı derece koku geliyor. Saat bir olmuş biz",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "buradan": 1,
+        "aşırı": 1,
+        "derece": 1,
+        "koku": 1,
+        "geliyor": 1,
+        "saat": 1,
+        "bir": 1,
+        "olmuş": 1,
+        "biz": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:16",
+      "speaker": "SPEAKER_01",
+      "text": "evimizde kokudan yatamıyoruz ya. Logarlarım mı? Neyin",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "evimizde": 1,
+        "kokudan": 1,
+        "yatamıyoruz": 1,
+        "logarlarım": 1,
+        "neyin": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:22",
+      "speaker": "SPEAKER_01",
+      "text": "kapanı açılar bilmiyorum. Allah bizi burada lasa da",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "kapanı": 1,
+        "açılar": 1,
+        "bilmiyorum": 1,
+        "allah": 1,
+        "bizi": 1,
+        "burada": 1,
+        "lasa": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:25",
+      "speaker": "SPEAKER_00",
+      "text": "kurtulsat. Nereye bağlı bu? Eee bahsettiğiniz yer Gaskiyen",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "kurtulsat": 1,
+        "nereye": 1,
+        "bağlı": 1,
+        "eee": 1,
+        "bahsettiğiniz": 1,
+        "yer": 1,
+        "gaskiyen": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:30",
+      "speaker": "SPEAKER_01",
+      "text": "bağlıdır. Evet. Gaskiyen bağlı. Ben bunun için",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "bağlıdır": 1,
+        "evet": 1,
+        "gaskiyen": 1,
+        "bağlı": 1,
+        "ben": 1,
+        "bunun": 1,
+        "için": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:33",
+      "speaker": "SPEAKER_01",
+      "text": "özellikle burada şu anlar size ne bildiri yapıyorum? Gayita",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "özellikle": 1,
+        "burada": 1,
+        "anlar": 1,
+        "size": 1,
+        "bildiri": 1,
+        "yapıyorum": 1,
+        "gayita": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:36",
+      "speaker": "SPEAKER_01",
+      "text": "ben ne alıyorum? Ben bunu özellikle Fatma Şahin'e",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "ben": 2,
+        "alıyorum": 1,
+        "bunu": 1,
+        "özellikle": 1,
+        "fatma": 1,
+        "şahin": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:39",
+      "speaker": "SPEAKER_01",
+      "text": "bildireceğim yahu artık yarın. Biz bir üç günden beri yediğimiz",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "bildireceğim": 1,
+        "yahu": 1,
+        "artık": 1,
+        "yarın": 1,
+        "biz": 1,
+        "bir": 1,
+        "günden": 1,
+        "beri": 1,
+        "yediğimiz": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:44",
+      "speaker": "SPEAKER_01",
+      "text": "içtiğimiz burnumuzdan geliyor ya. Isim, soyutumu",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "içtiğimiz": 1,
+        "burnumuzdan": 1,
+        "geliyor": 1,
+        "isim": 1,
+        "soyutumu": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:48",
+      "speaker": "SPEAKER_01",
+      "text": "öğrenebilir miyim? Bülent Ekinci. Talebinizi",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "öğrenebilir": 1,
+        "miyim": 1,
+        "bülent": 1,
+        "ekinci": 1,
+        "talebinizi": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:53",
+      "speaker": "SPEAKER_01",
+      "text": "oluşturuyorum. Abla bir oluşturun. Bu şey arıtma",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "oluşturuyorum": 1,
+        "abla": 1,
+        "bir": 1,
+        "oluşturun": 1,
+        "şey": 1,
+        "arıtma": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "00:57",
+      "speaker": "SPEAKER_01",
+      "text": "tesisi var burada. Arıtma tesisinden geliyor koku.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "tesisi": 1,
+        "var": 1,
+        "burada": 1,
+        "arıtma": 1,
+        "tesisinden": 1,
+        "geliyor": 1,
+        "koku": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:00",
+      "speaker": "SPEAKER_00",
+      "text": "Anlıyorum. Vatandaş Büyükşehir Belediyesi Gaskiy'e ait.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "anlıyorum": 1,
+        "vatandaş": 1,
+        "büyükşehir": 1,
+        "belediyesi": 1,
+        "gaskiy": 1,
+        "ait": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:09",
+      "speaker": "SPEAKER_01",
+      "text": "Arıtma tesisi değil mi? Arıtma tesisinin üç gündür",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "arıtma": 2,
+        "tesisi": 1,
+        "değil": 1,
+        "tesisinin": 1,
+        "gündür": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:14",
+      "speaker": "SPEAKER_00",
+      "text": "logar kapaklarını açtığından ötürü aşırı kötü kokuların",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "logar": 1,
+        "kapaklarını": 1,
+        "açtığından": 1,
+        "ötürü": 1,
+        "aşırı": 1,
+        "kötü": 1,
+        "kokuların": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:20",
+      "speaker": "SPEAKER_00",
+      "text": "olduğunu evde oturamadıklarını gece yatamadıklarını",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "olduğunu": 1,
+        "evde": 1,
+        "oturamadıklarını": 1,
+        "gece": 1,
+        "yatamadıklarını": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:24",
+      "speaker": "SPEAKER_00",
+      "text": "belirtmektedir. Aynen. Homurla alakalı müdahale talep",
+      "todo_statuses": [
+        "open"
+      ],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "belirtmektedir": 1,
+        "aynen": 1,
+        "homurla": 1,
+        "alakalı": 1,
+        "müdahale": 1,
+        "talep": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:29",
+      "speaker": "SPEAKER_01",
+      "text": "etmektedir. Sağ olun ablacığım. Talebinizi",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "etmektedir": 1,
+        "sağ": 1,
+        "olun": 1,
+        "ablacığım": 1,
+        "talebinizi": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:33",
+      "speaker": "SPEAKER_00",
+      "text": "oluşturmaktayım Bülent Bey.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "oluşturmaktayım": 1,
+        "bülent": 1,
+        "bey": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:42",
+      "speaker": "SPEAKER_01",
+      "text": "Buranın açık adresini rica ediyorum. Burası benim oturduğum",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "buranın": 1,
+        "açık": 1,
+        "adresini": 1,
+        "rica": 1,
+        "ediyorum": 1,
+        "burası": 1,
+        "benim": 1,
+        "oturduğum": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:48",
+      "speaker": "SPEAKER_01",
+      "text": "mevki Yeşilvadi konutları Gaziantep Şahin Bey, Farak",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "mevki": 1,
+        "yeşilvadi": 1,
+        "konutları": 1,
+        "gaziantep": 1,
+        "şahin": 1,
+        "bey": 1,
+        "farak": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:52",
+      "speaker": "SPEAKER_01",
+      "text": "Mahallesi Yeşilvadi konutları. Bu yolun öbür tarafında.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "mahallesi": 1,
+        "yeşilvadi": 1,
+        "konutları": 1,
+        "yolun": 1,
+        "öbür": 1,
+        "tarafında": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "01:59",
+      "speaker": "SPEAKER_00",
+      "text": "Havalanı yolu üzeri. Talebinizi oluşturuyorum.",
+      "todo_statuses": [
+        "open"
+      ],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "havalanı": 1,
+        "yolu": 1,
+        "üzeri": 1,
+        "talebinizi": 1,
+        "oluşturuyorum": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "02:13",
+      "speaker": "SPEAKER_00",
+      "text": "Ben şikayet talebinizi oluşturdum. Konuyla alakalı",
+      "todo_statuses": [
+        "open"
+      ],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "ben": 1,
+        "şikayet": 1,
+        "talebinizi": 1,
+        "oluşturdum": 1,
+        "konuyla": 1,
+        "alakalı": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "02:17",
+      "speaker": "SPEAKER_00",
+      "text": "müdahale sağlanacak. Dur Bülent Bey. Sağ olun. Biz aradığınız",
+      "todo_statuses": [
+        "open"
+      ],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "müdahale": 1,
+        "sağlanacak": 1,
+        "dur": 1,
+        "bülent": 1,
+        "bey": 1,
+        "sağ": 1,
+        "olun": 1,
+        "biz": 1,
+        "aradığınız": 1
+      }
+    },
+    {
+      "meeting": "dataset/1059856.mp3",
+      "time": "02:21",
+      "speaker": "SPEAKER_00",
+      "text": "için teşekkür ederim. Hayırlı geceler dilerim. Sağ olun.",
+      "todo_statuses": [],
+      "indexed_at": "2026-05-16T10:20:31.610026+00:00",
+      "tf": {
+        "için": 1,
+        "teşekkür": 1,
+        "ederim": 1,
+        "hayırlı": 1,
+        "geceler": 1,
+        "dilerim": 1,
+        "sağ": 1,
+        "olun": 1
+      }
+    }
+  ],
+  "idf": {
+    "arama": 3.70805020110221,
+    "hayırlı": 3.302585092994046,
+    "ederim": 3.302585092994046,
+    "yeşilvadi": 3.0149030205422647,
+    "akşamlar": 3.70805020110221,
+    "teşekkür": 3.302585092994046,
+    "mahallesi": 3.302585092994046,
+    "nin": 3.70805020110221,
+    "tarafında": 3.302585092994046,
+    "barenk": 3.70805020110221,
+    "tesisi": 3.0149030205422647,
+    "var": 3.302585092994046,
+    "arıtma": 2.791759469228055,
+    "karşı": 3.70805020110221,
+    "bir": 3.0149030205422647,
+    "saat": 3.70805020110221,
+    "biz": 3.0149030205422647,
+    "koku": 3.302585092994046,
+    "derece": 3.70805020110221,
+    "buradan": 3.70805020110221,
+    "olmuş": 3.70805020110221,
+    "geliyor": 3.0149030205422647,
+    "aşırı": 3.302585092994046,
+    "yatamıyoruz": 3.70805020110221,
+    "neyin": 3.70805020110221,
+    "kokudan": 3.70805020110221,
+    "logarlarım": 3.70805020110221,
+    "evimizde": 3.70805020110221,
+    "burada": 3.0149030205422647,
+    "bilmiyorum": 3.70805020110221,
+    "açılar": 3.70805020110221,
+    "kapanı": 3.70805020110221,
+    "lasa": 3.70805020110221,
+    "bizi": 3.70805020110221,
+    "allah": 3.70805020110221,
+    "gaskiyen": 3.302585092994046,
+    "nereye": 3.70805020110221,
+    "eee": 3.70805020110221,
+    "bağlı": 3.302585092994046,
+    "yer": 3.70805020110221,
+    "bahsettiğiniz": 3.70805020110221,
+    "kurtulsat": 3.70805020110221,
+    "evet": 3.70805020110221,
+    "bunun": 3.70805020110221,
+    "bağlıdır": 3.70805020110221,
+    "ben": 3.0149030205422647,
+    "için": 3.302585092994046,
+    "yapıyorum": 3.70805020110221,
+    "size": 3.70805020110221,
+    "anlar": 3.70805020110221,
+    "özellikle": 3.302585092994046,
+    "gayita": 3.70805020110221,
+    "bildiri": 3.70805020110221,
+    "alıyorum": 3.70805020110221,
+    "şahin": 3.302585092994046,
+    "bunu": 3.70805020110221,
+    "fatma": 3.70805020110221,
+    "artık": 3.70805020110221,
+    "yahu": 3.70805020110221,
+    "yediğimiz": 3.70805020110221,
+    "beri": 3.70805020110221,
+    "bildireceğim": 3.70805020110221,
+    "günden": 3.70805020110221,
+    "yarın": 3.70805020110221,
+    "içtiğimiz": 3.70805020110221,
+    "soyutumu": 3.70805020110221,
+    "isim": 3.70805020110221,
+    "burnumuzdan": 3.70805020110221,
+    "bülent": 3.0149030205422647,
+    "miyim": 3.70805020110221,
+    "talebinizi": 2.791759469228055,
+    "ekinci": 3.70805020110221,
+    "öğrenebilir": 3.70805020110221,
+    "oluşturuyorum": 3.302585092994046,
+    "şey": 3.70805020110221,
+    "abla": 3.70805020110221,
+    "oluşturun": 3.70805020110221,
+    "tesisinden": 3.70805020110221,
+    "gaskiy": 3.70805020110221,
+    "büyükşehir": 3.70805020110221,
+    "anlıyorum": 3.70805020110221,
+    "belediyesi": 3.70805020110221,
+    "ait": 3.70805020110221,
+    "vatandaş": 3.70805020110221,
+    "gündür": 3.70805020110221,
+    "tesisinin": 3.70805020110221,
+    "değil": 3.70805020110221,
+    "logar": 3.70805020110221,
+    "kötü": 3.70805020110221,
+    "ötürü": 3.70805020110221,
+    "kokuların": 3.70805020110221,
+    "açtığından": 3.70805020110221,
+    "kapaklarını": 3.70805020110221,
+    "evde": 3.70805020110221,
+    "oturamadıklarını": 3.70805020110221,
+    "yatamadıklarını": 3.70805020110221,
+    "gece": 3.70805020110221,
+    "olduğunu": 3.70805020110221,
+    "belirtmektedir": 3.70805020110221,
+    "talep": 3.70805020110221,
+    "alakalı": 3.302585092994046,
+    "müdahale": 3.302585092994046,
+    "homurla": 3.70805020110221,
+    "aynen": 3.70805020110221,
+    "etmektedir": 3.70805020110221,
+    "olun": 3.0149030205422647,
+    "sağ": 3.0149030205422647,
+    "ablacığım": 3.70805020110221,
+    "bey": 3.0149030205422647,
+    "oluşturmaktayım": 3.70805020110221,
+    "buranın": 3.70805020110221,
+    "burası": 3.70805020110221,
+    "ediyorum": 3.70805020110221,
+    "açık": 3.70805020110221,
+    "rica": 3.70805020110221,
+    "oturduğum": 3.70805020110221,
+    "adresini": 3.70805020110221,
+    "benim": 3.70805020110221,
+    "farak": 3.70805020110221,
+    "konutları": 3.302585092994046,
+    "gaziantep": 3.70805020110221,
+    "mevki": 3.70805020110221,
+    "öbür": 3.70805020110221,
+    "yolun": 3.70805020110221,
+    "havalanı": 3.70805020110221,
+    "üzeri": 3.70805020110221,
+    "yolu": 3.70805020110221,
+    "oluşturdum": 3.70805020110221,
+    "şikayet": 3.70805020110221,
+    "konuyla": 3.70805020110221,
+    "dur": 3.70805020110221,
+    "aradığınız": 3.70805020110221,
+    "sağlanacak": 3.70805020110221,
+    "geceler": 3.70805020110221,
+    "dilerim": 3.70805020110221
+  }
+}
