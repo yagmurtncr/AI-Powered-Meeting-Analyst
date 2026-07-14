@@ -1,0 +1,72 @@
+# 🧠 AI-Powered Meeting Analyst
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Whisper-ASR-EE4C2C" />
+  <img src="https://img.shields.io/badge/Pyannote-Diarization-blue" />
+  <img src="https://img.shields.io/badge/Ollama-Llama%203.1-000000?logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" />
+</p>
+
+A **privacy-first, fully local** meeting analysis system. Upload meeting audio and get a clean
+transcript, speaker diarization, summary, action items, and sentiment — all processed
+**on-device** so data never leaves the machine.
+
+> 📚 Detailed design and guides live in the docs below (written in Turkish):
+> [ARCHITECTURE](ARCHITECTURE.md) · [RUNNING](RUNNING.md) ·
+> [DATASET_PREPARATION](DATASET_PREPARATION.md) · [MODEL_EVALUATION](MODEL_EVALUATION.md) ·
+> [SPEAKER_IDENTITY_PLAN](SPEAKER_IDENTITY_PLAN.md)
+
+---
+
+## 🔎 Pipeline
+
+1. **Audio preprocessing** — VAD & denoising (Silero) to drop non-speech (`audio_preprocessor.py`, `ffmpeg_utils.py`)
+2. **Speaker diarization** — "who spoke when" (Pyannote / ECAPA embeddings)
+3. **Speech-to-text** — Whisper-based transcription
+4. **Alignment & Turkish text cleanup** — merge timestamps + punctuation/spelling
+5. **NLP analysis** — task-focused Turkish NLP; optional LLM fallback (`meeting_nlp.py`)
+6. **Summarization** — extractive/LLM summary via Ollama (Llama 3.1) (`llm_summary.py`)
+7. **Memory & search** — meeting memory indexed in Elasticsearch (`elastic_meeting_memory.py`, `meeting_store.py`)
+8. **Reporting** — per-meeting JSON + Markdown reports (`meeting_reports.py`, see `outputs/`)
+
+Orchestrated by `meeting_pipeline.py` and exposed through a FastAPI app (`api_app.py`).
+
+---
+
+## 🚀 Running
+
+```bash
+# 1. Configure environment (see .env.example)
+cp .env.example .env      # set HF_TOKEN, ELASTICSEARCH_URL, OLLAMA_URL, ...
+
+# 2. Start Elasticsearch (for meeting memory)
+docker compose -f docker-compose.elasticsearch.yml up -d
+
+# 3. Start the API app
+docker compose -f docker-compose.app.yml up --build
+```
+
+See [RUNNING.md](RUNNING.md) for the full, step-by-step guide. A quick proof-of-concept is in
+`poc.py`.
+
+---
+
+## ⚙️ Configuration (`.env`)
+
+| Variable | Purpose |
+|----------|---------|
+| `HF_TOKEN` | Hugging Face token for gated models (diarization) |
+| `ELASTICSEARCH_URL` | Meeting-memory index endpoint |
+| `OLLAMA_URL` / `OLLAMA_MODEL` | Local LLM for summarization (e.g. `llama3.1:8b`) |
+| `SUMMARY_MODEL_NAME` | Turkish summarization model |
+| `ENABLE_LLM_FALLBACK` | Use the LLM only when task-NLP is insufficient |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Whisper** (STT), **Pyannote / ECAPA** (diarization), **Silero VAD**
+- **Turkish NLP** models + **Ollama / Llama 3.1** for summarization
+- **FastAPI** backend, **Elasticsearch** memory, **Docker Compose** deployment
