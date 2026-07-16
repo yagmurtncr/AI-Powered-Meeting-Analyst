@@ -22,6 +22,18 @@ transcript, speaker diarization, summary, action items, and sentiment — all pr
 
 ## 🔎 Pipeline
 
+```mermaid
+flowchart LR
+    A["🎙️ Meeting audio"] --> PP["Preprocess<br/>VAD + denoise (Silero)"]
+    PP --> DIAR["Speaker diarization<br/>(Pyannote / ECAPA)"]
+    DIAR --> STT["Speech-to-text<br/>(Whisper)"]
+    STT --> ALIGN["Align + Turkish cleanup"]
+    ALIGN --> NLP["Task NLP"]
+    NLP --> SUM["Summary<br/>(Ollama · Llama 3.1)"]
+    SUM --> MEM[("Elasticsearch<br/>meeting memory")]
+    SUM --> REP["Reports<br/>(JSON + Markdown)"]
+```
+
 1. **Audio preprocessing** — VAD & denoising (Silero) to drop non-speech (`audio_preprocessor.py`, `ffmpeg_utils.py`)
 2. **Speaker diarization** — "who spoke when" (Pyannote / ECAPA embeddings)
 3. **Speech-to-text** — Whisper-based transcription
