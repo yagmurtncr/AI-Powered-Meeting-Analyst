@@ -1,4 +1,4 @@
-# 🧠 AI-Powered Meeting Analyst
+# 🧠 AI-Powered Meeting Analyst: turn meeting recordings into reports, fully on your computer
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" />
@@ -18,9 +18,31 @@ transcript, speaker diarization, summary, action items, and sentiment — all pr
 > [DATASET_PREPARATION](DATASET_PREPARATION.md) · [MODEL_EVALUATION](MODEL_EVALUATION.md) ·
 > [SPEAKER_IDENTITY_PLAN](SPEAKER_IDENTITY_PLAN.md)
 
+**English** · [Türkçe](README.tr.md)
+
+## What is this?
+
+After a meeting, someone has to write down who said what, what was decided and who will do what next. This project does that for Turkish meetings and calls: give it the recording and it returns a cleaned transcript split by speaker, a short summary, the mood of each speaker, and a list of action items. Everything runs **on your own machine**, so sensitive conversations are never sent to an outside service.
+
+- **Who said what:** voices are separated and each line is labelled with its speaker.
+- **What to do next:** decisions, action items and a to-do list are pulled out automatically.
+- **Private by design:** local speech models and a local LLM (Ollama, Llama 3.1).
+- **Searchable memory:** past meetings are stored in Elasticsearch to look up later.
+
+![From a meeting recording to a ready report](docs/images/how_it_works_en.svg)
+
+## 👀 A real example
+
+Here is part of the report the analyst produced for a real 2-minute complaint call in the repo ([`outputs/1059856_report.md`](outputs/1059856_report.md)). It found both speakers, measured how much each one talked, and listed four follow-up tasks without any manual work.
+
+![Sample report from a real call](docs/images/sample_report_en.svg)
+
 ---
 
 ## 🔎 Pipeline
+
+<details>
+<summary>Detailed pipeline</summary>
 
 ```mermaid
 flowchart LR
@@ -33,6 +55,8 @@ flowchart LR
     SUM --> MEM[("Elasticsearch<br/>meeting memory")]
     SUM --> REP["Reports<br/>(JSON + Markdown)"]
 ```
+
+</details>
 
 1. **Audio preprocessing** — VAD & denoising (Silero) to drop non-speech (`audio_preprocessor.py`, `ffmpeg_utils.py`)
 2. **Speaker diarization** — "who spoke when" (Pyannote / ECAPA embeddings)
