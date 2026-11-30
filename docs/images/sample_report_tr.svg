@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1000" height="400" rx="16" fill="#ffffff" stroke="#e5e5e5"/>
+<text x="24" y="42" font-size="22" font-weight="700" fill="#191919">Gerçek 2 dakikalık bir şikâyet görüşmesi için çıkan analiz</text>
+<text x="24" y="68" font-size="13" fill="#666666">outputs/1059856_report.md dosyasından alındı. Çıkarılan maddeler görüşmede geçtiği gibi gösteriliyor.</text>
+<rect x="20" y="90" width="440" height="290" rx="12" fill="#f7f9fc" stroke="#e5e5e5"/>
+<text x="40" y="122" font-size="15" font-weight="700" fill="#191919">Kim ne kadar konuştu</text>
+<text x="40" y="150" font-size="13" fill="#555555">Konuşmacı A (arayan)</text>
+<rect x="40" y="158" width="300" height="18" rx="9" fill="#e9edf3"/><rect x="40" y="158" width="172" height="18" rx="9" fill="#257de0"/>
+<text x="352" y="172" font-size="14" font-weight="700" fill="#191919">%57.2</text>
+<text x="40" y="194" font-size="12" fill="#666666">Duygu: negatif 0.85</text>
+<text x="40" y="212" font-size="13" fill="#555555">Konuşmacı B (temsilci)</text>
+<rect x="40" y="220" width="300" height="18" rx="9" fill="#e9edf3"/><rect x="40" y="220" width="128" height="18" rx="9" fill="#00b894"/>
+<text x="352" y="234" font-size="14" font-weight="700" fill="#191919">%42.8</text>
+<text x="40" y="256" font-size="12" fill="#666666">Duygu: pozitif 0.51</text>
+<text x="40" y="300" font-size="13" fill="#555555">Toplantı sağlık skoru: <tspan font-weight="700" fill="#191919">47/100</tspan> · 9 hızlı konuşmacı geçişi</text>
+<text x="40" y="330" font-size="13" fill="#555555">Anahtar kelimeler:</text>
+<text x="40" y="352" font-size="13" fill="#191919">arıtma · arama · talebinizi · tesisi · teşekkür</text>
+<rect x="480" y="90" width="500" height="290" rx="12" fill="#fff1ea" stroke="#f47230" stroke-width="1.5"/>
+<text x="500" y="122" font-size="15" font-weight="700" fill="#191919">Otomatik bulunan aksiyon maddeleri</text>
+<circle cx="512" cy="155" r="11" fill="#f47230"/><text x="512" y="160" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="534" y="160" font-size="14" fill="#191919">Müdahale talebi ilgili ekibe iletilecek.</text>
+<circle cx="512" cy="207" r="11" fill="#f47230"/><text x="512" y="212" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="534" y="212" font-size="14" fill="#191919">Talep kaydı oluşturulacak.</text>
+<circle cx="512" cy="259" r="11" fill="#f47230"/><text x="512" y="264" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="534" y="264" font-size="14" fill="#191919">Şikayet kaydı oluşturuldu.</text>
+<circle cx="512" cy="311" r="11" fill="#f47230"/><text x="512" y="316" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="534" y="316" font-size="14" fill="#191919">İlgili ekip müdahale sağlayacak.</text>
+</svg>
